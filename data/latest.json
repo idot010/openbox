@@ -1,667 +1,689 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
-  "dateLabel": "2026年11月29日 · 星期日",
-  "issue": "VOL. 011",
-  "edition": "第 011 期",
-  "coverage": "纽约 11 月 27 日 17:30 至 28 日 17:30（EST） · 北京 11 月 28 日 06:30 至 29 日 06:30",
-  "updatedAt": "2026-11-29T06:30:00+08:00",
-  "headline": "全球每日新闻简报｜2026年11月29日",
-  "dek": "以色列组阁出现轮任提议，俄乌报告新一轮袭击。台湾地方选举和核电公投揭晓，美国迎来两年多来最大银行倒闭，黑五线上支出创下新高。泰国则给出了拟发布采矿化学品出口禁令的时间。",
+  "date": "2026-11-30",
+  "dateLabel": "2026年11月30日 · 星期一",
+  "issue": "VOL. 012",
+  "edition": "第 012 期",
+  "coverage": "纽约 11 月 28 日 17:30 至 29 日 17:30（EST） · 北京 11 月 29 日 06:30 至 30 日 06:30",
+  "updatedAt": "2026-11-30T06:30:00+08:00",
+  "headline": "全球每日新闻简报｜2026年11月30日",
+  "dek": "西班牙提前大选后，人民党与 Vox 的初步席次跨过议会多数门槛。OPEC+ 延后决定下一阶段原油产量，以色列批准加沙稳定部队先遣试点。与此同时，刚果（金）本轮埃博拉疫情累计死亡超过六千，美国白宫就先进芯片流向回应，印度和英国出现两项大型交易或重组进展。",
   "spotlight": [
     [
-      "22 家",
-      "联合富达银行安排重开的网点"
+      "187 席",
+      "西班牙人民党与 Vox 初步合计席次"
     ],
     [
-      "131 亿美元",
-      "美国黑五线上支出"
+      "2027 年 6 月",
+      "OPEC+ 后续产量决策时间"
     ],
     [
-      "超 700 万票",
-      "台湾核电公投赞成票"
+      "6,025 人",
+      "刚果（金）本轮埃博拉已报告死亡"
     ]
   ],
   "stories": [
     {
-      "id": "2026-11-29-israel",
+      "id": "2026-11-30-spain",
       "section": "top",
-      "category": "国际政治",
-      "title": "内塔尼亚胡提议让艾森科特先任总理，以色列组阁进入关键阶段",
-      "summary": "以色列总理内塔尼亚胡 11 月 28 日提出与前军方参谋长加迪·艾森科特组建联合政府，并由艾森科特先任总理。在双方提出的轮任框架中，同一执政联盟的两位领导人会先后任职。艾森科特回应说，过去几周其团队寻求谈判时遭利库德集团搁置，并邀请对方围绕施政纲领重新谈。双方尚未公布协议。",
-      "fullBody": "以色列总理内塔尼亚胡 11 月 28 日提出与前军方参谋长加迪·艾森科特组建联合政府，并由艾森科特先任总理。在双方提出的轮任框架中，同一执政联盟的两位领导人会先后任职。艾森科特回应说，过去几周其团队寻求谈判时遭利库德集团搁置，并邀请对方围绕施政纲领重新谈。双方尚未公布协议。\n\n10 月 27 日大选没有给任何一方明确的组阁多数。以色列总统随后授权艾森科特尝试组阁，他这一周已分别与左翼的民主党和右翼的以色列家园党达成联盟协议。现有组阁期限是 12 月 6 日，可再延长 14 天。\n\n是否获得议会多数、各党如何分配部长职位，以及能否就安全政策形成共同纲领，将决定内塔尼亚胡的提议能否落实。组阁有进展，未来政府的政策仍取决于最终协议。\n\n新闻分析\n\n先任总理的让步给艾森科特增加了一条组阁路线。\n\n报道时间与核验　11 月 28 日。路透 17:21 UTC，已读原文。彭博核对官网标题及署名转载。",
+      "category": "欧洲政治",
+      "title": "桑切斯承认败选，西班牙人民党与 Vox 初步合计跨过多数门槛",
+      "summary": "西班牙 11 月 29 日举行提前议会选举。西班牙埃菲社报道，首相佩德罗·桑切斯已承认败选，并致电人民党领袖阿尔韦托·努涅斯·费霍祝贺。路透在约 92% 选票已统计时报道，人民党获 134 席，桑切斯所属工人社会党获 115 席，极右翼 Vox 获 53 席。",
+      "fullBody": "西班牙 11 月 29 日举行提前议会选举。西班牙埃菲社报道，首相佩德罗·桑切斯已承认败选，并致电人民党领袖阿尔韦托·努涅斯·费霍祝贺。路透在约 92% 选票已统计时报道，人民党获 134 席，桑切斯所属工人社会党获 115 席，极右翼 Vox 获 53 席。\n\n众议院共 350 席，绝对多数是 176 席。按这组计票快照，人民党与 Vox 合计 187 席，人民党单独的 134 席不足以达到这一门槛。Vox 上届获得 33 席，本次初步多出 20 席，增加了它在谈判中的筹码。\n\n接下来要看人民党选择与 Vox 正式联合执政，还是寻求其从政府外部支持首相任命和预算。截稿时已有选举结果和认输表态，最终席次及组阁条款待确认。\n\n新闻分析\n\nVox 的席次把选举胜负转化成了组阁谈判筹码。\n\n报道时间与核验　11 月 29 日。路透快讯 21:58 UTC，直播页面 22:04 UTC；彭博核对公开首页及直播入口。",
       "why": "",
       "source": "Reuters · Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/",
-          "label": "Reuters｜At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot"
+          "url": "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/",
+          "label": "Reuters｜Spain’s PM Sanchez concedes defeat in election, EFE reports"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/netanyahu-willing-to-let-eisenkot-serve-as-pm-first-in-rotation",
-          "label": "Bloomberg｜Netanyahu Offers to Step Aside in Unity Deal with Eisenkot"
+          "url": "https://www.reuters.com/live/spain-election-live-turnout-high-far-right-could-win-role-government-2026-11-29/",
+          "label": "Reuters｜Spain election results live: Sánchez concedes defeat as PP wins the most seats"
         },
         {
-          "url": "https://testc.arcamax.com/currentnews/newsheadlines/s-4353906",
-          "label": "ArcaMax｜彭博署名转载"
+          "url": "https://www.bloomberg.com/news/live-blog/2026-11-29/spain-s-election",
+          "label": "Bloomberg｜Spanish Conservatives Declare Victory in Election"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-ukraine",
+      "id": "2026-11-30-oil",
       "section": "top",
-      "category": "战争与能源",
-      "title": "俄乌互报新一轮袭击，乌方称击中俄罗斯南部炼厂",
-      "summary": "11 月 28 日，乌克兰方面称打击了俄罗斯罗斯托夫州的新沙赫京斯克炼厂，并袭击了俄国有管道运营商 Transneft 的两处设施。俄罗斯国防部同日称连夜击落 1,246 架乌克兰无人机，路透转述了俄方说法。美联社援引乌克兰官员称，俄方当天的无人机袭击在乌克兰各地造成至少 10 名平民死亡。",
-      "fullBody": "11 月 28 日，乌克兰方面称打击了俄罗斯罗斯托夫州的新沙赫京斯克炼厂，并袭击了俄国有管道运营商 Transneft 的两处设施。俄罗斯国防部同日称连夜击落 1,246 架乌克兰无人机，路透转述了俄方说法。美联社援引乌克兰官员称，俄方当天的无人机袭击在乌克兰各地造成至少 10 名平民死亡。\n\n炼厂把原油加工成汽油、柴油等产品，长距离输油管网则把原油输往炼厂和出口设施。两类设施如果停运，影响会先出现在区域加工与运输，持续多久取决于损坏程度、替代路线和维修速度。\n\n乌方公布了目标，俄方公布了拦截数字。各方的战果仍需要独立核实，暂未确认炼厂停工时长或对燃料供应的实际影响。\n\n新闻分析\n\n炼厂实际停工时间将决定这轮袭击对燃料供应的影响。\n\n报道时间与核验　11 月 28 日。路透 07:25 UTC；彭博摘要 16:18 UTC；美联社 13:00 UTC 报道，伤亡引自乌方官员。",
-      "why": "",
-      "source": "Reuters · Bloomberg",
-      "tag": "持续关注",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://www.reuters.com/business/aerospace-defense/russia-says-it-downed-1246-ukrainian-drones-overnight-2026-11-28/",
-          "label": "Reuters｜Russia says it downed 1,246 Ukrainian drones overnight"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
-          "label": "Bloomberg｜Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia"
-        },
-        {
-          "url": "https://apnews.com/article/7b90073462b64e1936285ec6bcf62cd2",
-          "label": "AP｜平民伤亡与双方通报"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-taiwan",
-      "section": "top",
-      "category": "亚洲选举与能源",
-      "title": "民进党夺回台中，国民党守住台北，台湾核电公投过关",
-      "summary": "台湾 11 月 28 日公布地方选举计票结果。路透报道，民进党至少赢得 22 个县市中的 9 个，上届为 5 个，并夺回台中。六个直辖市由民进党、国民党各拿下三个。台北市长蒋万安在竞争激烈的选举中击败民进党的沈伯洋，获得连任。上期是投票前瞻，本期新增计票结果。",
-      "fullBody": "台湾 11 月 28 日公布地方选举计票结果。路透报道，民进党至少赢得 22 个县市中的 9 个，上届为 5 个，并夺回台中。六个直辖市由民进党、国民党各拿下三个。台北市长蒋万安在竞争激烈的选举中击败民进党的沈伯洋，获得连任。上期是投票前瞻，本期新增计票结果。\n\n同日举行的核电公投也过关。彭博署名报道援引选务机构数据称，约 2,000 万名有资格的选民中，逾 700 万人投下赞成票，高于赞成票须达到全体合资格选民四分之一的门槛。台湾最后一座在役反应堆在 2025 年 5 月停机。\n\n台电正在评估马鞍山和国圣两座核电厂恢复发电的可能性。重新发电仍需安全审查和监管批准。半导体厂和数据中心需要稳定供电，即使评估顺利，核电能补多少电和何时能补也要看后续审查。\n\n新闻分析\n\n核电公投把供电争论推进到重启审查。\n\n报道时间与核验　11 月 28 日。路透 00:01 UTC 页面时间，后续版本含计票，单列更新时间未取得。彭博选举核对索引，核电以彭博署名转载核验，转载 17:29 UTC。",
+      "category": "原油与能源",
+      "title": "OPEC+ 延后决定 2027 年后续产量，伊拉克质疑产能评估",
+      "summary": "OPEC+ 11 月 29 日召开部长级会议，宣布继续磋商，原则上于 2027 年 6 月 6 日决定后续产量，市场条件允许时可提前。会后声明未列出 2027 年的逐国产量配额。阿尔及利亚称现有目标保持不变，路透援引代表称这将适用于明年第一季度。",
+      "fullBody": "OPEC+ 11 月 29 日召开部长级会议，宣布继续磋商，原则上于 2027 年 6 月 6 日决定后续产量，市场条件允许时可提前。会后声明未列出 2027 年的逐国产量配额。阿尔及利亚称现有目标保持不变，路透援引代表称这将适用于明年第一季度。\n\nOPEC+ 由石油输出国组织成员以及俄罗斯等合作产油国组成。产能指一个国家可持续生产的能力，配额指联盟分配给它的目标产量，实际出口还会受到运输与国内需求影响。路透援引知情人士称，伊拉克认为初步评估给出的日产约 490 万桶低估了本国产能。\n\n官方公告说，部分成员要求最迟在明年 3 月底前与独立顾问继续讨论。评估结果将作为决定后续目标的参考。海湾实际装运能否恢复和成员究竟生产多少，仍要分别看运输和生产数据。\n\n新闻分析\n\n产能口径争议延后了各国下一阶段的配额分配。\n\n报道时间与核验　11 月 29 日。路透页面显示 08:28 UTC，包含会后更新；彭博核对首页和署名转载；以 OPEC 公告核对决定。",
       "why": "",
       "source": "Reuters · Bloomberg",
       "tag": "持续关注",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
-          "label": "Reuters｜Ruling party makes gains in Taiwan local elections watched by China"
+          "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+          "label": "Reuters｜OPEC+ fails to make progress on key 2027 decisions as rifts emerge"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
-          "label": "Bloomberg｜Taiwan’s Ruling Party Flips Key City in Decade-Best Local Vote"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-continue-consultations-to-decide-output-levels",
+          "label": "Bloomberg｜OPEC+ to Decide Output Levels in Continued Consultations"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout",
-          "label": "Bloomberg｜Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout"
-        },
-        {
-          "url": "https://www.ndtvprofit.com/world/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout-12390303",
-          "label": "NDTV Profit｜彭博核电公投署名转载"
+          "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+          "label": "OPEC｜部长级会议公告"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-bank",
+      "id": "2026-11-30-gaza",
       "section": "top",
-      "category": "金融监管",
-      "title": "美国关闭联合富达银行，第一公民银行承接大部分存款",
-      "summary": "美国货币监理署 11 月 27 日关闭总部位于印第安纳州的联合富达银行，并指定联邦存款保险公司接管。监管机构认为该行经营状况不安全，可能无法履行债务。接管机构负责处置资产、安排存款和营业网点的交接。第一公民银行通过竞标接手大部分存款和资产，22 家网点按公告分周六和周一以新银行名义重开。",
-      "fullBody": "美国货币监理署 11 月 27 日关闭总部位于印第安纳州的联合富达银行，并指定联邦存款保险公司接管。监管机构认为该行经营状况不安全，可能无法履行债务。接管机构负责处置资产、安排存款和营业网点的交接。第一公民银行通过竞标接手大部分存款和资产，22 家网点按公告分周六和周一以新银行名义重开。\n\n按 9 月底的账面余额，接手资产约 59 亿美元，接手存款约 45 亿美元。联邦存款保险公司估计，存款保险基金将承担约 18.3 亿美元成本。保险基金由银行缴费支持，用于银行倒闭时保护受保存款。\n\n按资产计，这是美国自 2024 年 4 月以来最大的银行倒闭。接收资产和存款均是初步估值，最终金额仍可随交割资产负债表调整。\n\n新闻分析\n\n存款转接能缓解网点关闭对客户的即时冲击。\n\n报道时间与核验　监管公告为美国当地 11 月 27 日。路透 11 月 28 日 04:01 UTC，彭博标题及 Bloomberg Law 版本 10:20 UTC。",
+      "category": "中东外交",
+      "title": "以色列批准加沙国际稳定部队先遣试点入境",
+      "summary": "以色列外交部 11 月 29 日说，内阁批准国际稳定部队以初步试点形式进入加沙。这支部队是美国推动的加沙安排中拟由外国人员组成的力量。以方明确把解除哈马斯武装列为目标。彭博将这一决定放在美国敦促和平计划取得进展的背景下报道。",
+      "fullBody": "以色列外交部 11 月 29 日说，内阁批准国际稳定部队以初步试点形式进入加沙。这支部队是美国推动的加沙安排中拟由外国人员组成的力量。以方明确把解除哈马斯武装列为目标。彭博将这一决定放在美国敦促和平计划取得进展的背景下报道。\n\n以色列表示将继续与美国及其设立的和平委员会协作，并把加沙全面解除军事化列为重建的前提。以方的政策条件会直接影响重建时间和援助安排。\n\n首批人员何时抵达、由哪些国家派遣，以及各方会怎样执行任务，截稿时仍缺少可核实的细节。当前已确认的进展是以色列内阁授权先遣试点。\n\n新闻分析\n\n出兵承诺和任务权限将决定试点能否落地。\n\n报道时间与核验　11 月 29 日，路透 20:24 UTC，核对以色列外交部声明；彭博核对公开首页摘要。",
       "why": "",
       "source": "Reuters · Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/",
-          "label": "Reuters｜United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets"
+          "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
+          "label": "Reuters｜Israel says it will allow an initial pilot of International Stabilization Force into Gaza"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years",
-          "label": "Bloomberg｜United Fidelity Shut in Biggest US Bank Failure in Two Years"
-        },
-        {
-          "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
-          "label": "FDIC｜接管公告"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+          "label": "Bloomberg｜Israel to Allow First Foreign Peacekeepers to Deploy in Gaza"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-black-friday",
+      "id": "2026-11-30-ebola",
       "section": "top",
-      "category": "美国消费",
-      "title": "美国黑五线上消费达 131 亿美元，较去年增长约 11%",
-      "summary": "Adobe Analytics 11 月 28 日公布，美国消费者在 27 日黑色星期五的线上支出达 131 亿美元，同比增约 11%，超过该机构约 129 亿美元的预估。路透报道，电子产品、游戏和玩具是热门消费品，部分消费者也借折扣添置清洁、宠物护理等日用品。",
-      "fullBody": "Adobe Analytics 11 月 28 日公布，美国消费者在 27 日黑色星期五的线上支出达 131 亿美元，同比增约 11%，超过该机构约 129 亿美元的预估。路透报道，电子产品、游戏和玩具是热门消费品，部分消费者也借折扣添置清洁、宠物护理等日用品。\n\n彭博报道的另一组初值来自万事达卡。其 SpendingPulse 估计美国黑五零售额同比增长 5.8%，统计线上和门店，剔除汽车与汽油，并以当期价格计。Adobe 只计算线上支出。上一期写到的门店客流是到访人数，三种指标各自回答不同的问题。\n\n这两组数据都覆盖促销日。要判断整个购物季的需求，还要看折扣过后销售是否延续、商品销量增长有多少，以及零售商是否用更低利润换得销售额。\n\n新闻分析\n\n促销日线上销售强劲，整个购物季仍需观察。\n\n报道时间与核验　11 月 28 日。路透 14:07 UTC；彭博署名摘要 18:00 UTC；万事达卡官网公告。",
+      "category": "非洲公共卫生",
+      "title": "刚果（金）本轮埃博拉疫情累计死亡超过 6,000 人",
+      "summary": "刚果民主共和国政府截至 11 月 28 日的统计显示，本轮埃博拉疫情已在八个省累计确诊 12,254 例，死亡 6,025 人。路透 29 日报道，这是该国第 17 次埃博拉疫情，也是该国迄今最严重的一次。此次由本迪布焦型埃博拉病毒引发。",
+      "fullBody": "刚果民主共和国政府截至 11 月 28 日的统计显示，本轮埃博拉疫情已在八个省累计确诊 12,254 例，死亡 6,025 人。路透 29 日报道，这是该国第 17 次埃博拉疫情，也是该国迄今最严重的一次。此次由本迪布焦型埃博拉病毒引发。\n\n已报告确诊者的累计病死比例约为 49%。这一比例对应已经记录的病例与死亡，统计会受病例发现和报告进度影响。卫生机构面临的直接困难是患者常在病情严重时才抵达，部分患者始终未能进入治疗中心。\n\n非洲疾控中心此前公布的数据指出，超过六成已报告死亡发生在治疗中心之外。战事也影响东北部部分医疗设施的运作。后续需要看新增确诊与死亡，以及疑似患者能否更早获得检测和照护。\n\n新闻分析\n\n能否让患者更早获得照护，是降低死亡风险的关键。\n\n报道时间与核验　11 月 29 日 11:55 UTC，路透原文引用刚果（金）政府截至 28 日的数据，并转述非洲疾控中心与世卫组织早先披露的情况。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-deaths-congo-exceed-6000-government-data-shows-2026-11-29/",
+          "label": "Reuters｜Ebola deaths in Congo exceed 6,000, government data show"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-chips",
+      "section": "top",
+      "category": "科技与出口监管",
+      "title": "哈塞特称若证实先进芯片流入中国，美国应收紧管控",
+      "summary": "美国国家经济委员会主任凯文·哈塞特 11 月 29 日在 CBS 访谈中表示，如果证实受限制的先进芯片流向不应获得这些芯片的买方，美国应加强管控。彭博同时报道，已复任英伟达首席执行官的黄仁勋将赴国会，面对议员对芯片流向和公司治理的追问。",
+      "fullBody": "美国国家经济委员会主任凯文·哈塞特 11 月 29 日在 CBS 访谈中表示，如果证实受限制的先进芯片流向不应获得这些芯片的买方，美国应加强管控。彭博同时报道，已复任英伟达首席执行官的黄仁勋将赴国会，面对议员对芯片流向和公司治理的追问。\n\n上期已报道有关芯片和公司高层的争议，本期新增的是白宫官员的公开回应和国会审视。Blackwell 是英伟达的高性能 AI 芯片架构。出口许可决定哪些买方可以购买受限产品，追踪最终用途则关系到芯片获准出口后去了哪里。\n\n哈塞特的表态带有明确条件。涉事芯片是否违规流转、调查如何处理，以及下一代芯片的实际出口要求，都需要正式调查材料、国会证词或监管文本确认。\n\n新闻分析\n\n国会质询将把争议拉回芯片最终流向的证据。\n\n报道时间与核验　11 月 29 日，彭博两篇报道核对公开首页及署名转发入口；CBS 逐字稿标注 19:02 UTC 更新。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "持续关注",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+          "label": "Bloomberg｜US to Tighten Controls If Chips Reached China, Hassett Says"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+          "label": "Bloomberg｜Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+          "label": "CBS｜凯文·哈塞特完整访谈"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-yemen",
+      "section": "top",
+      "category": "红海与航运",
+      "title": "胡塞武装称袭击吉达港，沙特当局尚未确认",
+      "summary": "也门胡塞武装 11 月 29 日称，已袭击沙特红海港口吉达及东部省两处天然气设施。到截稿时，沙特当局尚未确认这番说法。沙特主导的联军当天另称，其在也门拉斯伊萨港摧毁了与胡塞武装有关的设施。",
+      "fullBody": "也门胡塞武装 11 月 29 日称，已袭击沙特红海港口吉达及东部省两处天然气设施。到截稿时，沙特当局尚未确认这番说法。沙特主导的联军当天另称，其在也门拉斯伊萨港摧毁了与胡塞武装有关的设施。\n\n拉斯伊萨是胡塞控制地区的主要燃料进口港。袭击声明和撤离警告会影响船东、承运企业和保险机构对靠港风险的判断，实际损失须等港口公告和船舶动态确认。\n\n沙特主导联军发言人在路透同日刊出的专访中说，如果胡塞接受联合国支持的和平路线图，战争可迅速结束，并称联军会继续施压。这是联军一方提出的条件。红海航运是否进一步受阻，取决于接下来港口运行和谈判进展。\n\n新闻分析\n\n靠港风险可能先于已确认的供应中断反映到运价。\n\n报道时间与核验　11 月 29 日。路透袭击稿页面 09:53 UTC，正文含后续声明；联军专访 10:43 UTC。袭击范围和损坏情况未获独立证实。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+          "label": "Reuters｜Yemen’s Houthis say they attacked Saudi Arabia’s Jeddah port"
+        },
+        {
+          "url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/",
+          "label": "Reuters｜Yemen war can end tomorrow if Houthis come to the table, Saudi-led coalition official says"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-tata",
+      "section": "top",
+      "category": "印度并购",
+      "title": "塔塔钢铁将回应约 35 亿美元交易的股东异议，披露期限延至 12 月 8 日",
+      "summary": "塔塔钢铁 11 月 29 日说，董事会将于 12 月 1 日讨论股东和其他利益相关方对收购 APL Apollo Tubes 方案的反馈。印度证券交易委员会已把收购要约详情的披露时限从 12 月 1 日延至 12 月 8 日。",
+      "fullBody": "塔塔钢铁 11 月 29 日说，董事会将于 12 月 1 日讨论股东和其他利益相关方对收购 APL Apollo Tubes 方案的反馈。印度证券交易委员会已把收购要约详情的披露时限从 12 月 1 日延至 12 月 8 日。\n\n塔塔钢铁生产钢材，APL Apollo 主要生产钢管。按此前协议，塔塔钢铁拟以约 16.7 亿美元购入 APL Apollo 的 26.4% 股权，并依法向公众股东发出最多再购 26% 的公开要约。约 35 亿美元是路透给出的整体交易口径。方案还安排 APL Apollo 收购塔塔钢铁的部分下游资产，即把钢材加工成更接近终端用途的业务。\n\n部分投资者和代理投票顾问担忧，塔塔取得控制权的同时，目标公司少数股东可能间接分担目标公司买入资产的成本。董事会会怎样回应、要约条款是否调整，仍待正式披露。\n\n新闻分析\n\n少数股东怎样分担资产交易成本，将影响方案能否获支持。\n\n报道时间与核验　11 月 29 日，路透原文 17:01 UTC。转载显示 16:58 UTC 首发、17:01 更新。所引为公司公告及投资者意见。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/",
+          "label": "Reuters｜Tata Steel board to weigh feedback on APL Apollo offer"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-water",
+      "section": "top",
+      "category": "英国公共事业",
+      "title": "英国泰晤士水务债权人拟以新资本和政府特别股权推进救助",
+      "summary": "路透 11 月 29 日转述《卫报》报道，泰晤士水务债权人财团预计最快周一提交修订版救助方案。报道说，方案包括约 100 亿英镑新资本，并拟向英国政府提供一种拥有特别权利的股份。它常被称为「黄金股」，在类似安排中可以赋予持有人对特定重大事项的权力，具体范围由协议决定。",
+      "fullBody": "路透 11 月 29 日转述《卫报》报道，泰晤士水务债权人财团预计最快周一提交修订版救助方案。报道说，方案包括约 100 亿英镑新资本，并拟向英国政府提供一种拥有特别权利的股份。它常被称为「黄金股」，在类似安排中可以赋予持有人对特定重大事项的权力，具体范围由协议决定。\n\n泰晤士水务为伦敦及周边约 1,600 万客户供水，正在重组约 200 亿英镑债务。报道指，新方案拟把主要债务减记比例提高至约 35%。新资本和债务减记分别意味着注入资金与债权人承担账面损失。\n\n水务监管机构 Ofwat 表示，新提案必须回应监管方和政府提出的问题，并照顾客户利益。提交、接受和执行是不同步骤。水价和投资安排仍要看披露的正式条件。\n\n新闻分析\n\n救助能否获批取决于政府权利和债权人损失如何落实。\n\n报道时间与核验　11 月 29 日 21:01 UTC，路透转述《卫报》并核对监管方回应，新方案细节尚待正式公布。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/thames-water-creditors-offer-uk-government-golden-share-rescue-bid-guardian-2026-11-29/",
+          "label": "Reuters｜Thames Water creditors offer UK government golden share in rescue bid, the Guardian reports"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-eisenkot",
+      "section": "reuters",
+      "category": "以色列政治",
+      "title": "会见内塔尼亚胡后，艾森科特重申对现有盟友的承诺",
+      "summary": "以色列前军方参谋长艾森科特与总理内塔尼亚胡 11 月 29 日在特拉维夫谈了约两小时。艾森科特的发言人证实，他向对方表示仍对现有阵营伙伴作出承诺。上一期报道的轮任提议本期进入了面对面谈判，双方联合声明仍承认有重大分歧，尚未达成联合执政协议。",
+      "fullBody": "以色列前军方参谋长艾森科特与总理内塔尼亚胡 11 月 29 日在特拉维夫谈了约两小时。艾森科特的发言人证实，他向对方表示仍对现有阵营伙伴作出承诺。上一期报道的轮任提议本期进入了面对面谈判，双方联合声明仍承认有重大分歧，尚未达成联合执政协议。\n\n报道时间与核验　11 月 29 日 13:33 UTC，路透原文及当事双方声明。彭博核对首页标题。",
       "why": "",
       "source": "Reuters · Bloomberg",
       "tag": "持续关注",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-          "label": "Reuters｜US Black Friday online spend rises 11% to a new high of $13.1 billion"
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/",
+          "label": "Reuters｜Israel’s Eisenkot plays down unity government option after meeting Netanyahu"
         },
         {
-          "url": "https://kompromatmedia.com/site/article.php?id=1571274",
-          "label": "Bloomberg｜Black Friday Spending Jumps as Consumer Confidence Rebounds（署名摘要）"
-        },
-        {
-          "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-SpendingPulse-Tech-Takes-Center-Stage-This-Black-Friday-as-U-S--Retail-Sales-Rise-5-8-YOY/default.aspx",
-          "label": "Mastercard｜SpendingPulse 初步统计"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+          "label": "Bloomberg｜Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-rare-earth",
-      "section": "top",
-      "category": "关键矿产",
-      "title": "泰国拟周一发布化学品出口禁令，应对缅甸稀土开采污染",
-      "summary": "泰国总理阿努廷 11 月 28 日表示，国防部计划于周一发布命令，限制用于采矿的化学品出口，以应对缅甸稀土开采可能带来的跨境河流污染。泰方此前已经提出限制计划，这次新增的信息是拟发布命令的日期和负责部门。",
-      "fullBody": "泰国总理阿努廷 11 月 28 日表示，国防部计划于周一发布命令，限制用于采矿的化学品出口，以应对缅甸稀土开采可能带来的跨境河流污染。泰方此前已经提出限制计划，这次新增的信息是拟发布命令的日期和负责部门。\n\n稀土是一组可用于制造高性能磁体的金属元素，应用包括电动机。部分矿山使用化学溶液提取矿物，河流监测可以帮助判断地下与地表水是否受影响。泰国称，8 月检测在多条跨境河流的若干地点发现砷超标。双方同意设 12 处联合采样点，预计从 12 月到次年 1 月展开联合采样。\n\n命令的完整清单和适用范围仍待公布。现有检测可确认部分地点污染超标，具体来源和出口限制将怎样影响矿产供给仍需跟进。\n\n新闻分析\n\n联合采样将帮助判断污染来自哪些环节。\n\n报道时间与核验　11 月 28 日。路透 13:00 UTC，核对原文及总理在政府电视节目中的表态。",
-      "why": "",
-      "source": "Reuters",
-      "tag": "持续关注",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://www.reuters.com/legal/litigation/thailand-issue-ban-exports-chemicals-used-myanmar-rare-earth-mining-monday-2026-11-28/",
-          "label": "Reuters｜Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-victoria",
-      "section": "top",
-      "category": "澳大利亚政治",
-      "title": "澳大利亚维州工党结束 12 年执政，保守派联盟获多数",
-      "summary": "澳大利亚维多利亚州 11 月 28 日举行州选举。澳大利亚广播公司在晚间计票时预计，中间偏右的自由党和国家党联盟至少赢得州议会下院 88 席中的 49 席，跨过组阁多数门槛。自由党州领袖杰丝·威尔逊有望成为该州首位经选举取得执政授权的女性州长。",
-      "fullBody": "澳大利亚维多利亚州 11 月 28 日举行州选举。澳大利亚广播公司在晚间计票时预计，中间偏右的自由党和国家党联盟至少赢得州议会下院 88 席中的 49 席，跨过组阁多数门槛。自由党州领袖杰丝·威尔逊有望成为该州首位经选举取得执政授权的女性州长。\n\n维多利亚是澳大利亚人口第二多的州，首府是墨尔本。工党已在当地执政 12 年。打出反移民立场的单一民族党预计只夺下一个席位，部分选区仍在计票。\n\n新政府将直接面对维州的预算、住房和公共服务压力。其他州和联邦也面对一些相似的民生议题，但全国层面的投票选择仍需结合各自选举观察。\n\n新闻分析\n\n维州的换届让住房和公共财政成为新政府的直接考题。\n\n报道时间与核验　11 月 28 日。路透 10:38 UTC，席次引自澳大利亚广播公司计票预测。彭博核对报道标题。",
-      "why": "",
-      "source": "Reuters · Bloomberg",
-      "tag": "",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/",
-          "label": "Reuters｜Australia’s conservatives oust Labor, see off One Nation in Victoria state"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/liberal-nationals-set-to-win-australia-s-victoria-in-labor-rout",
-          "label": "Bloomberg｜Australia’s Center-Right Coalition Routs Labor in Victoria"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-falklands",
-      "section": "top",
-      "category": "国际司法与能源",
-      "title": "国际海洋法法庭驳回阿根廷叫停福克兰群岛附近油气项目的临时请求",
-      "summary": "国际海洋法法庭 11 月 28 日以 18 票对 3 票，驳回阿根廷要求暂时停下 Sea Lion 油田项目的申请。该项目位于英国实际管辖、阿根廷也主张拥有主权的福克兰群岛附近。阿根廷称该群岛为马尔维纳斯群岛。",
-      "fullBody": "国际海洋法法庭 11 月 28 日以 18 票对 3 票，驳回阿根廷要求暂时停下 Sea Lion 油田项目的申请。该项目位于英国实际管辖、阿根廷也主张拥有主权的福克兰群岛附近。阿根廷称该群岛为马尔维纳斯群岛。\n\n临时措施是法庭在处理案件期间，为防止紧迫损害而可能下达的暂行命令。庭长表示，此次决定没有预判法庭对实体争议的管辖权。英方向法庭表示，钻探不会早于 2027 年 3 月，开采不会早于 2028 年 3 月。\n\n英国政府对决定表示欢迎。阿根廷总统米莱则表明将继续争取。对企业而言，眼下没有新增停工命令，项目后续仍取决于工程安排、融资和法律进展。\n\n新闻分析\n\n裁定暂时降低了项目被司法叫停的风险。\n\n报道时间与核验　11 月 28 日。路透 12:23 UTC，核对原文。彭博原题及链接核对索引。",
-      "why": "",
-      "source": "Reuters · Bloomberg",
-      "tag": "",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "label": "Reuters｜Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
-          "url": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
-          "label": "Bloomberg｜Argentina Loses Bid to Halt UK Oil Activity Off Falklands"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-spacex",
+      "id": "2026-11-30-kremlin",
       "section": "reuters",
-      "category": "科技",
-      "title": "马斯克称谷歌有意向 SpaceX 租用更多算力",
-      "summary": "马斯克 11 月 28 日在 X 上说，谷歌有意向 SpaceX 租用更多算力。算力是芯片和服务器执行数据处理的能力，租用这种资源可以让客户使用更多计算设备。两家公司已有多年租用协议，按 6 月披露的条款，谷歌从今年 10 月到 2029 年 6 月每月支付 9.2 亿美元。谷歌未立即回应路透，新增规模、价格和合同均待确认。",
-      "fullBody": "马斯克 11 月 28 日在 X 上说，谷歌有意向 SpaceX 租用更多算力。算力是芯片和服务器执行数据处理的能力，租用这种资源可以让客户使用更多计算设备。两家公司已有多年租用协议，按 6 月披露的条款，谷歌从今年 10 月到 2029 年 6 月每月支付 9.2 亿美元。谷歌未立即回应路透，新增规模、价格和合同均待确认。\n\n报道时间与核验　11 月 28 日 09:18 UTC。已读路透原文，新增需求来源为马斯克本人。",
+      "category": "俄乌外交",
+      "title": "俄方质疑欧洲参与乌克兰谈判及派员监督的方案",
+      "summary": "克里姆林宫发言人佩斯科夫 11 月 29 日在白俄罗斯国家电视台采访中批评欧洲国家提出在协议后部署人员，也质疑欧洲参与谈判的方式。美国特使此前表示俄方同意欧洲代表参加后续谈判，莫斯科则给参与设置条件。新表态显示，参与方席位与战后监督安排仍是两项待解决的问题。",
+      "fullBody": "克里姆林宫发言人佩斯科夫 11 月 29 日在白俄罗斯国家电视台采访中批评欧洲国家提出在协议后部署人员，也质疑欧洲参与谈判的方式。美国特使此前表示俄方同意欧洲代表参加后续谈判，莫斯科则给参与设置条件。新表态显示，参与方席位与战后监督安排仍是两项待解决的问题。\n\n报道时间与核验　11 月 29 日 20:46 UTC，路透转述俄媒引语。有关欧洲立场的描述归于俄方。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
-          "label": "Reuters｜Musk says Google is interested in renting more computing capacity from SpaceX"
+          "url": "https://www.reuters.com/world/kremlin-says-europe-hindering-ukraine-peace-prospects-2026-11-29/",
+          "label": "Reuters｜Kremlin says Europe hindering Ukraine peace prospects"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-eu-hybrid",
+      "id": "2026-11-30-iran",
       "section": "reuters",
-      "category": "汽车与气候",
-      "title": "欧盟委员会拟将插电混动车排放评估调整推迟至 2030 年",
-      "summary": "欧盟委员会 11 月 28 日表示，原拟 11 月 29 日更新的部分插电混动车排放估算，拟推迟到 2030 年 1 月 1 日。插电混动车既可以充电行驶，也可用燃油发动机。新方法原本要根据真实驾驶数据，降低对部分车型纯电行驶占比的估计。推迟给制造商更多时间改进车型，排放估算最终以有效的法规文本为准。",
-      "fullBody": "欧盟委员会 11 月 28 日表示，原拟 11 月 29 日更新的部分插电混动车排放估算，拟推迟到 2030 年 1 月 1 日。插电混动车既可以充电行驶，也可用燃油发动机。新方法原本要根据真实驾驶数据，降低对部分车型纯电行驶占比的估计。推迟给制造商更多时间改进车型，排放估算最终以有效的法规文本为准。\n\n报道时间与核验　11 月 28 日 14:37 UTC。已读路透原文，依据欧盟委员会表态。",
+      "category": "伊朗政治",
+      "title": "伊朗议会通过情报重组法案纲要",
+      "summary": "伊朗议长 11 月 29 日表示，最高领袖莫杰塔巴·哈梅内伊已下令改组情报体系，议会当天批准法案纲要。前任情报部长在 3 月遇袭身亡，正式继任者仍未任命。正在审议的条款拟扩大部长人选范围，法案仍须接受宪法监护委员会审查。",
+      "fullBody": "伊朗议长 11 月 29 日表示，最高领袖莫杰塔巴·哈梅内伊已下令改组情报体系，议会当天批准法案纲要。前任情报部长在 3 月遇袭身亡，正式继任者仍未任命。正在审议的条款拟扩大部长人选范围，法案仍须接受宪法监护委员会审查。\n\n报道时间与核验　11 月 29 日 12:22 UTC，路透原文引用议长和伊朗国有媒体。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
-          "label": "Reuters｜EU set to delay plug-in hybrid emissions rating update until 2030"
+          "url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/",
+          "label": "Reuters｜Iran’s supreme leader orders intelligence ministry overhaul"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-india-ipo",
+      "id": "2026-11-30-brazil",
       "section": "reuters",
-      "category": "资本市场",
-      "title": "印度证监机构研究上市前股票交易平台",
-      "summary": "印度证券交易委员会主席 11 月 28 日表示，监管方正在考虑为准备首次公开募股的企业设立单独股票交易渠道，计划发布征求意见文件。首次公开募股通常称为 IPO，指企业首次面向公众发行股票。上市前交易可能给部分早期股东提供退出机会，谁可以参与、如何披露股权和估值仍有待征询。",
-      "fullBody": "印度证券交易委员会主席 11 月 28 日表示，监管方正在考虑为准备首次公开募股的企业设立单独股票交易渠道，计划发布征求意见文件。首次公开募股通常称为 IPO，指企业首次面向公众发行股票。上市前交易可能给部分早期股东提供退出机会，谁可以参与、如何披露股权和估值仍有待征询。\n\n报道时间与核验　11 月 28 日 15:20 UTC。已读路透原文。彭博核对原题和链接。",
-      "why": "",
-      "source": "Reuters · Bloomberg",
-      "tag": "",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://www.reuters.com/legal/government/india-markets-regulator-considering-platform-trading-pre-ipo-shares-2026-11-28/",
-          "label": "Reuters｜India markets regulator considering platform for trading pre-IPO shares"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-          "label": "Bloomberg｜India’s SEBI Weighs Exchange Platform for Pre-IPO Shares"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-iowa",
-      "section": "reuters",
-      "category": "环境与公共卫生",
-      "title": "艾奥瓦州爆炸后首批供水样本未检出铅",
-      "summary": "初步检测公布后，路透 11 月 28 日报道，艾奥瓦州叠氮化铅爆炸所在区域的 38 份饮用水供水样本均未检出铅。这个结果覆盖已检测的样本，部分土壤和室内环境检测仍待完成。居民面临的暴露风险还需要结合完整的采样结果评估。",
-      "fullBody": "初步检测公布后，路透 11 月 28 日报道，艾奥瓦州叠氮化铅爆炸所在区域的 38 份饮用水供水样本均未检出铅。这个结果覆盖已检测的样本，部分土壤和室内环境检测仍待完成。居民面临的暴露风险还需要结合完整的采样结果评估。\n\n报道时间与核验　11 月 28 日 09:55 UTC。已读路透原文，数据来自官方初测。",
+      "category": "拉美金融与司法",
+      "title": "巴西 Banco Master 案出现新一轮预防性拘押",
+      "summary": "巴西联邦警察和最高法院证实，一名涉 Banco Master 调查的嫌疑人被预防性拘押。路透援引两名匿名警方向消息人士确认当事人为巴伊亚州商人利马，警方称其违反了此前的预防措施。案件涉及有组织犯罪、洗钱和金融体系犯罪等调查方向，拘押属于调查程序。",
+      "fullBody": "巴西联邦警察和最高法院证实，一名涉 Banco Master 调查的嫌疑人被预防性拘押。路透援引两名匿名警方向消息人士确认当事人为巴伊亚州商人利马，警方称其违反了此前的预防措施。案件涉及有组织犯罪、洗钱和金融体系犯罪等调查方向，拘押属于调查程序。\n\n报道时间与核验　11 月 29 日 01:06 UTC，拘押获官方确认，身份由匿名警方人士告知路透。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/business/environment/first-soil-water-tests-after-iowa-lead-azide-blast-show-negligible-contamination-2026-11-28/",
-          "label": "Reuters｜First soil, water tests after Iowa lead azide blast show negligible contamination"
+          "url": "https://www.reuters.com/business/finance/brazil-police-arrest-former-banco-master-ceo-sources-say-2026-11-29/",
+          "label": "Reuters｜Brazil police arrest former Banco Master CEO, sources say"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-bhutan",
+      "id": "2026-11-30-crete",
       "section": "reuters",
-      "category": "金融监管",
-      "title": "币安获准推进在不丹建立亚洲枢纽的计划",
-      "summary": "币安 11 月 28 日表示，已取得在不丹建立亚洲枢纽所需的初步监管批准。这家加密货币交易平台选择了不丹的盖莱普正念城市。初步批准表明设点计划可以推进，何时能正式提供服务仍取决于后续许可及合规要求。",
-      "fullBody": "币安 11 月 28 日表示，已取得在不丹建立亚洲枢纽所需的初步监管批准。这家加密货币交易平台选择了不丹的盖莱普正念城市。初步批准表明设点计划可以推进，何时能正式提供服务仍取决于后续许可及合规要求。\n\n报道时间与核验　11 月 28 日。已核对路透报道，初步批准由币安披露，正式运营日期待确认。",
+      "category": "欧洲移民",
+      "title": "希腊克里特岛周末迎来大批移民，安排临时安置",
+      "summary": "希腊方面 11 月 29 日说，周末有超过 1,000 人在克里特岛外海获救，另有数百人抵达该岛。希腊海岸警卫队说，周日从四艘船上救起约 245 人。地方政府称港口约有 2,000 人等待安置，希腊计划下周启动向本土接收中心的定期转运。",
+      "fullBody": "希腊方面 11 月 29 日说，周末有超过 1,000 人在克里特岛外海获救，另有数百人抵达该岛。希腊海岸警卫队说，周日从四艘船上救起约 245 人。地方政府称港口约有 2,000 人等待安置，希腊计划下周启动向本土接收中心的定期转运。\n\n报道时间与核验　11 月 29 日，路透原文与署名转载。不同数字分别是周末救援量、周日分项和港口待安置人数。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/world/asia-pacific/binance-gets-preliminary-approval-establish-asia-hub-bhutan-2026-11-28/",
-          "label": "Reuters｜Binance gets preliminary approval to establish Asia hub in Bhutan"
+          "url": "https://www.reuters.com/world/greece-faces-most-difficult-migrant-influx-1700-rescued-or-arrive-near-crete-2026-11-29/",
+          "label": "Reuters｜Greece faces most difficult migrant influx as hundreds rescued or arrive on Crete"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-albanese",
+      "id": "2026-11-30-philippines",
       "section": "reuters",
-      "category": "国际人权",
-      "title": "联合国特别报告员阿尔巴内塞在被哥斯达黎加拒绝入境后抵达墨西哥",
-      "summary": "负责监测被占巴勒斯坦领土人权问题的联合国特别报告员弗朗切斯卡·阿尔巴内塞 11 月 28 日抵达墨西哥城，此前哥斯达黎加拒绝她入境。联合国人权事务高级专员对拒绝入境表示关切。特别报告员以独立专家身份开展调查和发表报告，此次访问能否继续进行取决于各接待国的安排。",
-      "fullBody": "负责监测被占巴勒斯坦领土人权问题的联合国特别报告员弗朗切斯卡·阿尔巴内塞 11 月 28 日抵达墨西哥城，此前哥斯达黎加拒绝她入境。联合国人权事务高级专员对拒绝入境表示关切。特别报告员以独立专家身份开展调查和发表报告，此次访问能否继续进行取决于各接待国的安排。\n\n报道时间与核验　11 月 28 日 18:15 UTC。路透原文核对抵达现场和当事方说法。",
+      "category": "东南亚政治",
+      "title": "菲律宾副总统莎拉·杜特尔特拟出席弹劾审理作证",
+      "summary": "菲律宾副总统莎拉·杜特尔特的律师 11 月 29 日表示，她计划周五在参议院弹劾审理中作证。检方此前撤下其余三项指控，参议员目前只剩一项关于来源不明财产的指控待裁决。杜特尔特否认不当行为，裁决可能影响她能否参加 2028 年总统选举。",
+      "fullBody": "菲律宾副总统莎拉·杜特尔特的律师 11 月 29 日表示，她计划周五在参议院弹劾审理中作证。检方此前撤下其余三项指控，参议员目前只剩一项关于来源不明财产的指控待裁决。杜特尔特否认不当行为，裁决可能影响她能否参加 2028 年总统选举。\n\n报道时间与核验　11 月 29 日 12:00 UTC，路透原文引用辩护律师及提交文件。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/world/americas/un-rapporteur-albanese-arrives-mexico-after-costa-rica-barred-her-entry-2026-11-28/",
-          "label": "Reuters｜UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry"
+          "url": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-testify-her-impeachment-trial-lawyer-says-2026-11-29/",
+          "label": "Reuters｜Philippines’ VP Duterte to testify in her impeachment trial, lawyer says"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-iran-singer",
-      "section": "reuters",
-      "category": "中东社会",
-      "title": "路透追访伊朗歌手遭鞭刑案，内部人士解读政治背景",
-      "summary": "路透 11 月 28 日援引内部人士，补充报道了伊朗一名歌手此前遭鞭刑的背景。受访者将处罚解读为强硬派向公众发出的警告，这是他们对政治动机的判断。报道的新内容是对内部反应和决策背景的采访，处罚发生在此前。",
-      "fullBody": "路透 11 月 28 日援引内部人士，补充报道了伊朗一名歌手此前遭鞭刑的背景。受访者将处罚解读为强硬派向公众发出的警告，这是他们对政治动机的判断。报道的新内容是对内部反应和决策背景的采访，处罚发生在此前。\n\n报道时间与核验　11 月 28 日 07:14 UTC。已核对路透原文，动机归于受访者。",
-      "why": "",
-      "source": "Reuters",
-      "tag": "",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://www.reuters.com/world/middle-east/irans-flogging-singer-was-warning-anxious-hardliners-insiders-say-2026-11-28/",
-          "label": "Reuters｜Iran’s flogging of singer was a warning from anxious hardliners, insiders say"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-tirana",
+      "id": "2026-11-30-tirana",
       "section": "reuters",
       "category": "欧洲社会",
-      "title": "阿尔巴尼亚首都反政府示威发生冲突",
-      "summary": "学生主导的反政府示威于 11 月 28 日在阿尔巴尼亚首都地拉那发生冲突。活动发生在该国独立日。路透现场报道记录了示威者和警方对峙，后续需要留意警方发布的拘捕和伤亡信息。",
-      "fullBody": "学生主导的反政府示威于 11 月 28 日在阿尔巴尼亚首都地拉那发生冲突。活动发生在该国独立日。路透现场报道记录了示威者和警方对峙，后续需要留意警方发布的拘捕和伤亡信息。\n\n报道时间与核验　11 月 28 日 13:14 UTC，另见约 14:58 UTC 的转载更新。已核对路透报道。",
+      "title": "阿尔巴尼亚第二天抗议发生冲突，新增 12 人受伤",
+      "summary": "数千名示威者 11 月 29 日在阿尔巴尼亚首都地拉那上街，要求总理拉马下台。当地卫生官员称，继周六有逾 60 人受伤后，周日再有 12 人受伤。示威者对就业、教育及其所指的政府腐败表达不满，政府否认腐败并呼吁对话。",
+      "fullBody": "数千名示威者 11 月 29 日在阿尔巴尼亚首都地拉那上街，要求总理拉马下台。当地卫生官员称，继周六有逾 60 人受伤后，周日再有 12 人受伤。示威者对就业、教育及其所指的政府腐败表达不满，政府否认腐败并呼吁对话。\n\n报道时间与核验　11 月 29 日 16:36 UTC，路透现场报道，伤者数字来自卫生官员。",
       "why": "",
       "source": "Reuters",
-      "tag": "",
-      "date": "2026-11-28",
+      "tag": "持续关注",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/",
-          "label": "Reuters｜Student-led protest against government turns violent in Albania"
+          "url": "https://www.reuters.com/world/violence-erupts-albania-second-day-anti-government-protests-2026-11-29/",
+          "label": "Reuters｜Violence erupts in Albania on second day of anti-government protests"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-wlfi",
+      "id": "2026-11-30-boj",
+      "section": "reuters",
+      "category": "日本货币政策",
+      "title": "日本央行前官员预计 12 月可能加息",
+      "summary": "日本央行前官员前田荣治在路透刊出的访谈中说，除非股市明显再跌，日本央行 12 月很可能加息，2027 年政策利率可能升至 2% 至 2.25%。他认为中东冲突抬高日本的进口燃料等成本，通胀可能超过央行 2% 的目标。利率路径是前官员预测，下一次会议及工资数据将提供新的判断依据。",
+      "fullBody": "日本央行前官员前田荣治在路透刊出的访谈中说，除非股市明显再跌，日本央行 12 月很可能加息，2027 年政策利率可能升至 2% 至 2.25%。他认为中东冲突抬高日本的进口燃料等成本，通胀可能超过央行 2% 的目标。利率路径是前官员预测，下一次会议及工资数据将提供新的判断依据。\n\n报道时间与核验　路透页面 11 月 29 日 22:04 UTC，日本当地已是 30 日。采访在周五进行。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/business/boj-likely-raise-rates-december-may-reach-225-next-year-maeda-says-2026-11-29/",
+          "label": "Reuters｜BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-nz",
+      "section": "reuters",
+      "category": "大洋洲政治",
+      "title": "新西兰看守总理与机会党领袖展开组阁接触",
+      "summary": "新西兰总理克里斯托弗·卢克森 11 月 29 日与机会党领袖Qiulae Wong会面，发言人形容会面具有建设性。卢克森所在国家党和两名原执政伙伴所在政党合计 65 席，新进入议会的机会党有 7 席。机会党最终支持哪一方及会提出什么政策条件，仍在谈判。",
+      "fullBody": "新西兰总理克里斯托弗·卢克森 11 月 29 日与机会党领袖Qiulae Wong会面，发言人形容会面具有建设性。卢克森所在国家党和两名原执政伙伴所在政党合计 65 席，新进入议会的机会党有 7 席。机会党最终支持哪一方及会提出什么政策条件，仍在谈判。\n\n报道时间与核验　11 月 29 日。路透原文及新西兰本地报道核对；彭博报道标题见当日索引。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong-2026-11-29/",
+          "label": "Reuters｜New Zealand PM Luxon holds constructive coalition talks with Opportunity’s Wong"
+        },
+        {
+          "url": "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/11/29/national-opportunity-leaders-meet-with-government-hanging-in-balance/",
+          "label": "TVNZ｜新西兰当地报道"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-gulf-stocks",
+      "section": "reuters",
+      "category": "中东市场",
+      "title": "海湾多数股市周日收涨，红海风险仍受关注",
+      "summary": "海湾多数股市 11 月 29 日收涨。路透报道，前一个交易日全球股市上扬与黄金反弹为部分市场提供支持。受访分析师同时关注红海港口威胁和产油国会议结果。这里描述的是周日当地收盘，市场驱动因素来自报道与受访者判断。",
+      "fullBody": "海湾多数股市 11 月 29 日收涨。路透报道，前一个交易日全球股市上扬与黄金反弹为部分市场提供支持。受访分析师同时关注红海港口威胁和产油国会议结果。这里描述的是周日当地收盘，市场驱动因素来自报道与受访者判断。\n\n报道时间与核验　11 月 29 日 13:11 UTC，路透市场稿。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
+          "label": "Reuters｜Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-swiss",
       "section": "bloomberg",
-      "category": "数字资产",
-      "title": "特朗普家族支持的 WLFI 代币一夜跌约一半",
-      "summary": "路透报道，World Liberty Financial 的 WLFI 代币 11 月 28 日上午约报 0.018 美元，前一天约为 0.039 美元。该项目称交易所币安自动结算、关闭了相关永续合约头寸。永续合约是没有固定到期日的衍生品，投资者常用它放大价格敞口。币安表示正在审查交易和执行数据，跌势的具体触发因素仍待核实。",
-      "fullBody": "路透报道，World Liberty Financial 的 WLFI 代币 11 月 28 日上午约报 0.018 美元，前一天约为 0.039 美元。该项目称交易所币安自动结算、关闭了相关永续合约头寸。永续合约是没有固定到期日的衍生品，投资者常用它放大价格敞口。币安表示正在审查交易和执行数据，跌势的具体触发因素仍待核实。\n\n报道时间与核验　11 月 28 日。路透 16:45 UTC，彭博署名摘要 19:30 UTC。价格为盘中快照。",
+      "category": "欧洲安全政策",
+      "title": "瑞士公投以 54.3% 赞成通过放宽军品出口规则",
+      "summary": "瑞士选民 11 月 29 日通过《军用物资法》修正案，官方结果显示赞成率 54.3%。放宽的重点包括为特定伙伴提供更灵活的出口和再出口规则。再出口指买方获得军品后再转给第三国。政府认为新规则有利于维持本国产业及欧洲合作，后续仍需看具体审批如何执行。",
+      "fullBody": "瑞士选民 11 月 29 日通过《军用物资法》修正案，官方结果显示赞成率 54.3%。放宽的重点包括为特定伙伴提供更灵活的出口和再出口规则。再出口指买方获得军品后再转给第三国。政府认为新规则有利于维持本国产业及欧洲合作，后续仍需看具体审批如何执行。\n\n报道时间与核验　11 月 29 日，彭博核对署名转载和原文入口。路透页面 06:01 UTC，后续正文含官方结果。",
       "why": "",
       "source": "Bloomberg · Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-crypto-venture-s-token-sinks-50-as-billionaire-ups-attack",
-          "label": "Bloomberg｜Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/swiss-voters-back-easier-weapons-exports-in-win-for-arms-makers",
+          "label": "Bloomberg｜Swiss Voters Back Easier Arms Exports in Latest Neutrality Shift"
         },
         {
-          "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
-          "label": "Reuters｜Trump-backed World Liberty crypto token falls around 50% overnight"
+          "url": "https://www.reuters.com/business/aerospace-defense/swiss-vote-easing-weapons-exports-test-neutrality-2026-11-29/",
+          "label": "Reuters｜Neutral Switzerland votes to ease weapons exports"
+        },
+        {
+          "url": "https://www.admin.ch/en/amendment-to-the-war-materiel-act",
+          "label": "瑞士联邦政府｜表决及法案说明"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-nigeria",
+      "id": "2026-11-30-korea",
       "section": "bloomberg",
-      "category": "非洲金融",
-      "title": "尼日利亚央行计划 2027 年一季度推出回购及利率掉期市场",
-      "summary": "彭博 11 月 28 日报道，尼日利亚央行计划在 2027 年一季度推出央行级回购市场和隔夜指数掉期市场。回购通常是以证券作抵押的短期融资。隔夜指数掉期可以帮助交易双方管理短期利率波动。央行希望借此改善银行体系的流动性管理及政策利率传导，推出日期和交易规则仍待明确。",
-      "fullBody": "彭博 11 月 28 日报道，尼日利亚央行计划在 2027 年一季度推出央行级回购市场和隔夜指数掉期市场。回购通常是以证券作抵押的短期融资。隔夜指数掉期可以帮助交易双方管理短期利率波动。央行希望借此改善银行体系的流动性管理及政策利率传导，推出日期和交易规则仍待明确。\n\n报道时间与核验　11 月 28 日 14:39 UTC，彭博署名摘要。",
+      "category": "韩国金融市场",
+      "title": "韩国总统支持应对异常波动，金融机构商议扩大股市稳定基金",
+      "summary": "韩国总统李在明 11 月 29 日表示，应对异常市场波动有必要。彭博据当地媒体报道，金融机构正考虑把股市稳定基金扩大到约 20 万亿韩元，约合 150 亿美元。市场稳定基金可在波动严重时提供购买资金或流动性。20 万亿韩元是讨论规模，筹资承诺和是否动用仍待确认。",
+      "fullBody": "韩国总统李在明 11 月 29 日表示，应对异常市场波动有必要。彭博据当地媒体报道，金融机构正考虑把股市稳定基金扩大到约 20 万亿韩元，约合 150 亿美元。市场稳定基金可在波动严重时提供购买资金或流动性。20 万亿韩元是讨论规模，筹资承诺和是否动用仍待确认。\n\n报道时间与核验　11 月 29 日，核对彭博报道索引及多家媒体公开转述。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-          "label": "Bloomberg｜Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+          "label": "Bloomberg｜South Korea Stock Rescue Fund May Double as Talks Said to Begin"
         },
         {
-          "url": "https://www.zenguardterminal.com/news/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets-2026-11-28-bbb348",
-          "label": "署名摘要｜彭博内容核验"
+          "url": "https://www.at-pulse.com/stories/11734/",
+          "label": "AT Pulse｜市场稳定基金规模与公开转述"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-zimbabwe",
+      "id": "2026-11-30-eu-carbon",
       "section": "bloomberg",
-      "category": "非洲央行",
-      "title": "津巴布韦将政策利率从 27.5% 下调到 25%",
-      "summary": "津巴布韦央行把政策利率下调 2.5 个百分点至 25%，新利率立即生效。央行货币政策委员会于 11 月 27 日开会，津巴布韦广播公司 28 日报道了结果。政策利率是中央银行影响市场借贷成本的基准，商业银行贷款利率能降多少仍有待观察。",
-      "fullBody": "津巴布韦央行把政策利率下调 2.5 个百分点至 25%，新利率立即生效。央行货币政策委员会于 11 月 27 日开会，津巴布韦广播公司 28 日报道了结果。政策利率是中央银行影响市场借贷成本的基准，商业银行贷款利率能降多少仍有待观察。\n\n报道时间与核验　11 月 28 日。彭博核对标题，交叉核对津巴布韦广播公司。",
+      "category": "欧盟气候政策",
+      "title": "爱尔兰建议将欧盟碳拍卖收入的脱碳投资最低比例设为 40%",
+      "summary": "作为欧盟轮值主席国，爱尔兰提出把成员国须投入脱碳的本国碳配额拍卖收入最低比例定为 40%。碳配额是允许企业排放一定数量温室气体的许可，政府拍卖配额取得收入。改变最低比例会影响财政资金留给减排项目的规模，具体规则仍要经欧盟谈判。",
+      "fullBody": "作为欧盟轮值主席国，爱尔兰提出把成员国须投入脱碳的本国碳配额拍卖收入最低比例定为 40%。碳配额是允许企业排放一定数量温室气体的许可，政府拍卖配额取得收入。改变最低比例会影响财政资金留给减排项目的规模，具体规则仍要经欧盟谈判。\n\n报道时间与核验　11 月 29 日，依据彭博官网独家摘要及 Carbon Pulse 同日更新；彭博原文访问受限。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/zimbabwe-cuts-rate-to-25-keeps-world-s-highest-real-yield",
-          "label": "Bloomberg｜Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/ireland-floats-plan-to-bridge-eu-divide-on-carbon-market-reform",
+          "label": "Bloomberg｜Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform"
         },
         {
-          "url": "https://www.zbcnews.co.zw/rbz-cuts-bank-policy-rate-from-27-5-to-25/",
-          "label": "ZBC｜津巴布韦央行降息"
+          "url": "https://carbon-pulse.com/576405/",
+          "label": "Carbon Pulse｜同日行业报道"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-thailand-eu",
+      "id": "2026-11-30-lv",
       "section": "bloomberg",
-      "category": "国际贸易",
-      "title": "泰国希望在 2027 年底前完成对欧盟的贸易协定谈判",
-      "summary": "泰国总理阿努廷 11 月 28 日表示，泰方力争在 2027 年底前与欧盟谈妥贸易协定。自由贸易协定通常涉及相互降低关税、服务市场准入以及商品如何认定原产地。这是泰方提出的目标，具体安排仍要由双方谈定。",
-      "fullBody": "泰国总理阿努廷 11 月 28 日表示，泰方力争在 2027 年底前与欧盟谈妥贸易协定。自由贸易协定通常涉及相互降低关税、服务市场准入以及商品如何认定原产地。这是泰方提出的目标，具体安排仍要由双方谈定。\n\n报道时间与核验　11 月 28 日。核对彭博索引和署名摘要。",
+      "category": "中国消费与公司",
+      "title": "据彭博报道，路易威登拟更换中国内地主管",
+      "summary": "彭博援引匿名知情人士称，路易威登准备更换中国内地业务主管丹尼尔·迪奇科。母公司 LVMH 第三季度在亚太地区剔除日本后的营收下滑 5%，中国市场销售走弱是报道所述背景。LVMH 拒绝评论，管理调整与继任安排尚未公开确认。",
+      "fullBody": "彭博援引匿名知情人士称，路易威登准备更换中国内地业务主管丹尼尔·迪奇科。母公司 LVMH 第三季度在亚太地区剔除日本后的营收下滑 5%，中国市场销售走弱是报道所述背景。LVMH 拒绝评论，管理调整与继任安排尚未公开确认。\n\n报道时间与核验　11 月 29 日，署名转载 14:34 UTC。人事计划来自匿名人士。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
-          "label": "Bloomberg｜Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+          "label": "Bloomberg｜Louis Vuitton Said to Plan China CEO Change as Sales Weaken"
         },
         {
-          "url": "https://kompromatmedia.com/site/article.php?id=1550908",
-          "label": "署名摘要｜彭博内容核验"
+          "url": "https://www.ndtvprofit.com/business/louis-vuitton-said-to-plan-china-ceo-change-as-sales-weaken-12393121",
+          "label": "NDTV Profit｜彭博署名转载"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-ecb",
+      "id": "2026-11-30-em-bonds",
       "section": "bloomberg",
-      "category": "欧洲央行",
-      "title": "欧洲央行两名官员谈到进一步收紧货币政策的可能",
-      "summary": "欧洲央行副行长武伊契奇和奥地利央行行长科赫在接受奥地利《信使报》采访时谈及通胀和继续收紧政策的可能性。收紧通常意味着提高借贷利率，为物价降温。采访在 11 月 23 日和 26 日进行，彭博在纽约 27 日傍晚报道，欧洲央行随后公开采访文本。两名官员的看法仍需结合下一次政策会议及最新通胀数据判断。",
-      "fullBody": "欧洲央行副行长武伊契奇和奥地利央行行长科赫在接受奥地利《信使报》采访时谈及通胀和继续收紧政策的可能性。收紧通常意味着提高借贷利率，为物价降温。采访在 11 月 23 日和 26 日进行，彭博在纽约 27 日傍晚报道，欧洲央行随后公开采访文本。两名官员的看法仍需结合下一次政策会议及最新通胀数据判断。\n\n报道时间与核验　11 月 27 日 22:49 UTC 彭博署名摘要，欧洲央行官网刊载采访。",
+      "category": "全球债券",
+      "title": "新兴市场本币债券本季小幅上涨，与全球股市分化",
+      "summary": "彭博 11 月 29 日的市场分析称，据其汇编数据，截至稿件统计时，新兴市场本币债券本季度回报约为 0.7%，同期一项 MSCI 全球股票指数下跌约 5.7%。本币债券以发行者所在经济体的货币计价，跨境投资者的实际回报还会受汇率影响。两组数字是本季迄今的数据，不同期限和市场的债券仍会有不同表现。",
+      "fullBody": "彭博 11 月 29 日的市场分析称，据其汇编数据，截至稿件统计时，新兴市场本币债券本季度回报约为 0.7%，同期一项 MSCI 全球股票指数下跌约 5.7%。本币债券以发行者所在经济体的货币计价，跨境投资者的实际回报还会受汇率影响。两组数字是本季迄今的数据，不同期限和市场的债券仍会有不同表现。\n\n报道时间与核验　11 月 29 日，彭博数据分析。署名转载时间 14:27 UTC。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/vujcic-and-kocher-hint-at-more-ecb-rate-hiking-kurier-reports",
-          "label": "Bloomberg｜Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+          "label": "Bloomberg｜Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks"
         },
         {
-          "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.de.html",
-          "label": "ECB｜官方访谈德文全文"
+          "url": "https://www.ndtvprofit.com/markets/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks-12393098",
+          "label": "NDTV Profit｜彭博署名转载"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-tesla",
+      "id": "2026-11-30-us-jobs",
       "section": "bloomberg",
-      "category": "公司治理",
-      "title": "挪威主权基金拟在股东大会反对特斯拉高管薪酬议案",
-      "summary": "管理挪威主权财富基金的挪威央行投资管理部门披露，打算在特斯拉 12 月 3 日的年度股东会上投反对票。该表决涉及特斯拉 2025 年高管薪酬。主权财富基金由政府持有，作为公司股东可在年会上表达意见，议案结果要等其他股东投票后才能确定。",
-      "fullBody": "管理挪威主权财富基金的挪威央行投资管理部门披露，打算在特斯拉 12 月 3 日的年度股东会上投反对票。该表决涉及特斯拉 2025 年高管薪酬。主权财富基金由政府持有，作为公司股东可在年会上表达意见，议案结果要等其他股东投票后才能确定。\n\n报道时间与核验　11 月 28 日。彭博原题与索引核对，对投票意向另查公开转述。",
+      "category": "美国就业与利率",
+      "title": "美国债市关注 12 月 4 日就业报告对加息预期的影响",
+      "summary": "彭博报道，债券交易员把即将发布的 11 月就业报告视为美联储 12 月会议前的重要信息。另据彭博周度前瞻，经济学家预计非农就业增加约 9 万，失业率维持约 4.1%。非农就业衡量农业以外的受薪岗位变化。如果实际数字、工资增长或前值修订明显偏离预期，市场利率定价可能调整。",
+      "fullBody": "彭博报道，债券交易员把即将发布的 11 月就业报告视为美联储 12 月会议前的重要信息。另据彭博周度前瞻，经济学家预计非农就业增加约 9 万，失业率维持约 4.1%。非农就业衡量农业以外的受薪岗位变化。如果实际数字、工资增长或前值修订明显偏离预期，市场利率定价可能调整。\n\n报道时间与核验　11 月 29 日，彭博市场前瞻及公开署名转载。9 万和 4.1% 均为预测。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-          "label": "Bloomberg｜Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+          "label": "Bloomberg｜Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path"
         },
         {
-          "url": "https://www.investing.com/news/company-news/norways-wealth-fund-to-vote-against-musks-tesla-pay-package-again-5054280",
-          "label": "Investing.com｜投票意向"
+          "url": "https://uk.finance.yahoo.com/news/bond-traders-look-jobs-data-200000793.html",
+          "label": "Yahoo Finance｜彭博署名转载"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-india-growth",
+      "id": "2026-11-30-bangladesh",
       "section": "bloomberg",
-      "category": "亚洲宏观",
-      "title": "印度财政部提示中东局势和厄尔尼诺可能推高通胀",
-      "summary": "印度财政部的月度回顾认为，国内经济仍有增长动能，同时提示中东局势和厄尔尼诺可能加大通胀风险。厄尔尼诺是热带太平洋海温偏高的现象，可能影响季风降雨和农作物产量。对印度而言，农产和进口能源价格分别是这两类风险的主要传导渠道。",
-      "fullBody": "印度财政部的月度回顾认为，国内经济仍有增长动能，同时提示中东局势和厄尔尼诺可能加大通胀风险。厄尔尼诺是热带太平洋海温偏高的现象，可能影响季风降雨和农作物产量。对印度而言，农产和进口能源价格分别是这两类风险的主要传导渠道。\n\n报道时间与核验　11 月 28 日 11:23 UTC 彭博署名摘要，交叉核对当地财经媒体。",
+      "category": "南亚政治",
+      "title": "孟加拉国冲突致两人死亡，前总理哈西娜返国计划加剧紧张",
+      "summary": "孟加拉国前总理谢赫·哈西娜宣布有意结束流亡后，其支持者与对立阵营发生冲突。彭博和当地媒体 11 月 29 日报道，冲突造成两人死亡，另有多人受伤。返国计划是否会实际执行，以及警方后续怎样处置，要看当事方和执法机关的公告。",
+      "fullBody": "孟加拉国前总理谢赫·哈西娜宣布有意结束流亡后，其支持者与对立阵营发生冲突。彭博和当地媒体 11 月 29 日报道，冲突造成两人死亡，另有多人受伤。返国计划是否会实际执行，以及警方后续怎样处置，要看当事方和执法机关的公告。\n\n报道时间与核验　11 月 29 日。彭博核对首页标题与索引，并与当地媒体交叉核对。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
-          "label": "Bloomberg｜India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/two-killed-in-bangladesh-clashes-as-political-tension-escalates",
+          "label": "Bloomberg｜Two Killed in Bangladesh Clashes as Political Tension Escalates"
         },
         {
-          "url": "https://www.moneycontrol.com/news/business/economy/india-sees-robust-growth-momentum-flags-el-nino-west-asia-risks-14090867.html",
-          "label": "Moneycontrol｜印度财政部月度回顾"
+          "url": "https://www.dhakatribune.com/bangladesh/politics/426117/two-killed-as-clashes-arson-blasts-mark-awami",
+          "label": "Dhaka Tribune｜当地报道"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-alberta",
+      "id": "2026-11-30-saudi-loadings",
       "section": "bloomberg",
-      "category": "加拿大政治",
-      "title": "阿尔伯塔省长敦促执政党结束独立公投后的内耗",
-      "summary": "加拿大阿尔伯塔省长丹妮尔·史密斯在执政党年会上敦促党员把注意力转回下一次省选。上月省内选民在公投中否决了脱离加拿大的提议，此后保守派内部仍有分歧。史密斯警告，党内长期分裂会给反对党带来机会。",
-      "fullBody": "加拿大阿尔伯塔省长丹妮尔·史密斯在执政党年会上敦促党员把注意力转回下一次省选。上月省内选民在公投中否决了脱离加拿大的提议，此后保守派内部仍有分歧。史密斯警告，党内长期分裂会给反对党带来机会。\n\n报道时间与核验　11 月 28 日 19:27 UTC 彭博署名摘要，交叉核对加拿大通讯社。讲话于当地 27 日举行。",
+      "category": "原油运输",
+      "title": "卫星资料显示沙特海湾原油装运在短暂停缓后回升",
+      "summary": "彭博 11 月 29 日报道，其观察的卫星资料显示，沙特在海湾的原油装船活动回升。装船活动衡量货物从码头上船的情况，实际出口恢复的程度还要看船舶是否离港、航线是否畅通及目的地卸货。公开摘要未提供可复核的完整数量序列。",
+      "fullBody": "彭博 11 月 29 日报道，其观察的卫星资料显示，沙特在海湾的原油装船活动回升。装船活动衡量货物从码头上船的情况，实际出口恢复的程度还要看船舶是否离港、航线是否畅通及目的地卸货。公开摘要未提供可复核的完整数量序列。\n\n报道时间与核验　11 月 29 日，彭博首页标题和索引确认，未取得全文与装运量明细。",
       "why": "",
       "source": "Bloomberg",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://kompromatmedia.com/site/article.php?id=1576577",
-          "label": "Bloomberg｜Alberta Premier Warns Party to Stem Infighting Over Separatism（署名摘要）"
-        },
-        {
-          "url": "https://nationalnewswatch.com/2026/11/28/albertas-smith-warns-her-party-s-members-that-division-will-hand-power-to-ndp",
-          "label": "Canadian Press｜党代会现场报道"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull",
+          "label": "Bloomberg｜Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-la-quake",
+      "id": "2026-11-30-space",
       "section": "brief",
-      "category": "自然灾害",
-      "title": "洛杉矶附近发生 5.0 级地震",
-      "summary": "美国地质调查局记录，南加州曼哈顿海滩以西近海于当地 11 月 28 日 09:30 发生 5.0 级地震。",
-      "fullBody": "美国地质调查局记录，南加州曼哈顿海滩以西近海于当地 11 月 28 日 09:30 发生 5.0 级地震。\n\n报道时间与核验　11 月 28 日 17:30:29 UTC 为地震发生时点。彭博署名摘要 18:13 UTC，震级以美国地质调查局为准。",
-      "why": "",
-      "source": "Bloomberg",
-      "tag": "",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://kompromatmedia.com/site/article.php?id=1571273",
-          "label": "Bloomberg｜Los Angeles Area Rattled by 5.0 Magnitude Earthquake（署名摘要）"
-        },
-        {
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-          "label": "USGS｜地震事件页面"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-libya",
-      "section": "brief",
-      "category": "国际安全",
-      "title": "泽连斯基称乌方在利比亚对俄船行动未与伙伴协调",
-      "summary": "乌克兰总统泽连斯基说，他在当地 11 月 27 日晚与意大利总理梅洛尼通话时，表示有关行动未与伙伴协调。这是继上期报道相关事件后新增的乌方说法。",
-      "fullBody": "乌克兰总统泽连斯基说，他在当地 11 月 27 日晚与意大利总理梅洛尼通话时，表示有关行动未与伙伴协调。这是继上期报道相关事件后新增的乌方说法。\n\n报道时间与核验　11 月 28 日 09:37 UTC。路透原文，协调情况为泽连斯基表态。",
-      "why": "",
-      "source": "Reuters",
-      "tag": "持续关注",
-      "date": "2026-11-28",
-      "links": [
-        {
-          "url": "https://www.reuters.com/world/africa/ukraines-attack-russian-ship-libya-was-not-coordinated-with-partners-zelenskiy-2026-11-28/",
-          "label": "Reuters｜Ukraine’s attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says"
-        }
-      ],
-      "stats": []
-    },
-    {
-      "id": "2026-11-29-connecticut",
-      "section": "brief",
-      "category": "美国司法",
-      "title": "美国最高法院下周将听取对康涅狄格州枪械禁令的挑战",
-      "summary": "美国最高法院拟于 12 月 2 日听取口头辩论，案件涉及康涅狄格州在桑迪胡克小学枪击案后扩大的半自动枪械禁令。目前是开庭预告。",
-      "fullBody": "美国最高法院拟于 12 月 2 日听取口头辩论，案件涉及康涅狄格州在桑迪胡克小学枪击案后扩大的半自动枪械禁令。目前是开庭预告。\n\n报道时间与核验　11 月 28 日 11:06 UTC。核对路透原文。",
+      "category": "航天",
+      "title": "搭载巴基斯坦航天员的神舟二十三号启程返回",
+      "summary": "神舟二十三号于北京时间 11 月 29 日 23:42 撤离天宫空间站，开始返回地球。乘员包括首位进入中国空间站的外籍航天员穆罕默德·齐尚·阿里，以及张志远、黎家盈。",
+      "fullBody": "神舟二十三号于北京时间 11 月 29 日 23:42 撤离天宫空间站，开始返回地球。乘员包括首位进入中国空间站的外籍航天员穆罕默德·齐尚·阿里，以及张志远、黎家盈。\n\n报道时间与核验　11 月 29 日 16:25 UTC，路透页面时间。撤离时间由新华社转述中国载人航天工程办公室的消息。本稿采用窗口内可复核的撤离时点。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/",
-          "label": "Reuters｜Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban"
+          "url": "https://www.reuters.com/science/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-2026-11-29/",
+          "label": "Reuters｜China’s Shenzhou-23 spacecraft carrying Pakistani astronaut lands"
+        },
+        {
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/29/china-s-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+          "label": "路透署名转载｜最初稿记录撤离时点"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-china-winter",
+      "id": "2026-11-30-eurostar",
       "section": "brief",
-      "category": "中国消费",
-      "title": "路透走访发现平价羽绒服热销，部分高端品牌需求仍强",
-      "summary": "路透 11 月 28 日报道，部分消费者青睐 500 元以内的羽绒服。报道同时记录了部分高端品牌的增长，说明需求因价位和品牌而异。",
-      "fullBody": "路透 11 月 28 日报道，部分消费者青睐 500 元以内的羽绒服。报道同时记录了部分高端品牌的增长，说明需求因价位和品牌而异。\n\n报道时间与核验　11 月 28 日 01:05 UTC。路透消费专题，走访及数据与报道时间不同。",
+      "category": "欧洲交通",
+      "title": "里尔至布鲁塞尔铁路事故扰乱欧洲之星服务",
+      "summary": "欧洲之星说，紧急人员处理里尔与布鲁塞尔之间线路上的事故，导致伦敦与里尔、布鲁塞尔之间，以及巴黎与布鲁塞尔间的列车取消或延误。",
+      "fullBody": "欧洲之星说，紧急人员处理里尔与布鲁塞尔之间线路上的事故，导致伦敦与里尔、布鲁塞尔之间，以及巴黎与布鲁塞尔间的列车取消或延误。\n\n报道时间与核验　11 月 29 日 15:35 UTC，路透原文，依据运营商公告。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/business/retail-consumer/chinas-premium-puffer-jacket-push-meets-consumer-resistance-2026-11-28/",
-          "label": "Reuters｜China’s premium puffer jacket push meets consumer resistance"
+          "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/",
+          "label": "Reuters｜Eurostar services hit by widespread cancellations after incident on Lille-Brussels line"
         }
       ],
       "stats": []
     },
     {
-      "id": "2026-11-29-parade",
+      "id": "2026-11-30-pakistan-mine",
       "section": "brief",
-      "category": "美国社会",
-      "title": "因天气推迟的纽约梅西百货感恩节游行举行",
-      "summary": "第 100 届梅西百货感恩节游行于 11 月 28 日在纽约曼哈顿举行。原定在感恩节举行的游行因风暴推迟，路透图片记录了当天活动。",
-      "fullBody": "第 100 届梅西百货感恩节游行于 11 月 28 日在纽约曼哈顿举行。原定在感恩节举行的游行因风暴推迟，路透图片记录了当天活动。\n\n报道时间与核验　11 月 28 日 16:51 UTC。路透图片报道。",
+      "category": "南亚社会",
+      "title": "巴基斯坦俾路支省煤矿遇袭，11 人死亡",
+      "summary": "巴基斯坦俾路支省 11 月 29 日发生针对煤矿工人的袭击。当地官员表示，共有 11 名矿工死亡。",
+      "fullBody": "巴基斯坦俾路支省 11 月 29 日发生针对煤矿工人的袭击。当地官员表示，共有 11 名矿工死亡。\n\n报道时间与核验　11 月 29 日 15:46 UTC，路透原文，伤亡来自当地官员。",
       "why": "",
       "source": "Reuters",
       "tag": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "links": [
         {
-          "url": "https://www.reuters.com/pictures/pictures-100th-macys-thanksgiving-day-parade-2026-11-28/",
-          "label": "Reuters｜Pictures: 100th Macy’s Thanksgiving Day Parade"
+          "url": "https://www.reuters.com/world/asia-pacific/gunmen-kill-11-coal-miners-pakistans-balochistan-2026-11-29/",
+          "label": "Reuters｜Gunmen kill 11 coal miners in Pakistan’s Balochistan"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-moldova",
+      "section": "brief",
+      "category": "欧洲地方选举",
+      "title": "摩尔多瓦加告兹自治区选出新领导人",
+      "summary": "摩尔多瓦的加告兹自治区 11 月 29 日选举地方领导人。该地区与俄罗斯关系密切，选举涉及自治区领导权，中央与地方关系仍需观察。",
+      "fullBody": "摩尔多瓦的加告兹自治区 11 月 29 日选举地方领导人。该地区与俄罗斯关系密切，选举涉及自治区领导权，中央与地方关系仍需观察。\n\n报道时间与核验　11 月 29 日 18:48 UTC，路透原文。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/",
+          "label": "Reuters｜Moldova’s pro-Russian Gagauzia region elects new leader"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "2026-11-30-iran-iraq",
+      "section": "brief",
+      "category": "中东外交",
+      "title": "伊朗向到访的伊拉克安全官员提出边境安全问题",
+      "summary": "伊拉克一名安全官员到访德黑兰。路透 11 月 29 日报道，伊朗方面借此敦促伊拉克加强边境安全，相关措施如何落实仍待两国后续说明。",
+      "fullBody": "伊拉克一名安全官员到访德黑兰。路透 11 月 29 日报道，伊朗方面借此敦促伊拉克加强边境安全，相关措施如何落实仍待两国后续说明。\n\n报道时间与核验　11 月 29 日 14:34 UTC，路透原文。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-29",
+      "links": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/iran-presses-border-security-iraqi-security-official-visits-tehran-2026-11-29/",
+          "label": "Reuters｜Iran presses for border security as Iraqi security official visits Tehran"
         }
       ],
       "stats": []
@@ -669,47 +691,47 @@
   ],
   "trends": [
     {
-      "title": "稳定供给成为能源项目的共同考题",
-      "body": "台湾核电公投和泰国拟发布采矿化学品出口禁令都指向供给链的实际约束。前者涉及芯片厂和数据中心需要的稳定电力，后者涉及生产电机磁体所用矿物的上游。核电投票和贸易限制会改变项目的政策环境，产能与供应成本还取决于重启审批和矿区替代供应。",
-      "watch": "看台湾电厂的安全审查进度、泰国禁令的化学品清单以及跨境河流的联合监测结果。"
+      "title": "原油市场同时消化配额延后与实际航运风险",
+      "body": "OPEC+ 推迟决定 2027 年后续产量，彭博卫星观察显示部分沙特装船活动恢复，胡塞武装则公布了对红海港口及设施的袭击说法。产量目标、船只实际装货与货物能否准时到达，分别影响不同环节。即使码头装船恢复，运输时长和保险成本仍可能因港口形势而变动。",
+      "watch": "跟踪 OPEC+ 产能复核、港口运行公告和连续油轮离港数据。"
     },
     {
-      "title": "借贷成本的变化通过不同渠道传给企业和家庭",
-      "body": "尼日利亚筹备以证券作抵押的短期融资市场，欧洲央行官员仍关注通胀，津巴布韦则已下调政策利率。市场工具能帮助银行调度现金，政策利率影响融资价格。两者都可能改变贷款条件，传导幅度仍取决于银行资金成本和风险。",
-      "watch": "看尼日利亚市场规则、欧元区下一批通胀数据与津巴布韦商业贷款利率。"
+      "title": "获胜与组阁之间仍有一道议会门槛",
+      "body": "西班牙人民党初步领先，新西兰执政阵营争取机会党支持，以色列两名领导人会面后仍有分歧。议会中只要单一政党无法凑足支持，小党就能影响组阁条款、预算或首相任命安排。不同国家制度各异，共同的核验信号是席次清单和政党公开承诺。",
+      "watch": "跟踪西班牙最终计票和联盟文件、新西兰机会党支持方向和以色列组阁最后期限。"
     },
     {
-      "title": "高销售额和家庭是否更宽裕需要分别用数据回答",
-      "body": "美国黑五线上支出创新高，路透在中国的羽绒服走访也见到平价商品热销与部分高端品牌增长并存。折扣会把部分购买集中到促销窗口，名义销售增幅也会受价格与商品组合影响。两组材料来自不同市场，适合用来观察消费者如何选择购买时点和价位。",
-      "watch": "看节后销量、退货和折扣结束后是否仍有需求，并结合通胀与实际消费数据。"
+      "title": "资产价格同时反映利率路径和持有风险",
+      "body": "彭博报道新兴市场本币债券本季迄今跑赢其比较的全球股指，债市又在等待美国就业报告。韩国金融机构同时讨论扩大稳定基金。美国就业和工资数据会影响利率预期，政策性资金的动用条件会影响市场面对波动时可获得多少流动性。不同市场对这两种变化的敏感度并不相同。",
+      "watch": "看美国非农、工资和前值修订，以及韩国基金的正式规模、资金承诺和触发条件。"
     }
   ],
   "coverageChecklist": [
     [
       "两家首页",
-      "截稿后复查两家公开首页。路透首页可见台湾地方选举、以色列组阁及伊朗追访。彭博公开首页可见美国银行处置、以色列组阁与 WLFI，已收录。"
+      "截稿后复查 Reuters 与 Bloomberg 公开首页。收录西班牙选举、OPEC+、加沙、芯片管控、刚果（金）埃博拉、也门局势与组阁进展。"
     ],
     [
       "彭博访问",
-      "部分原文访问受限。使用首页标题、日期索引、署名转载或公开摘要，并对可取得的数据与官方或其他可靠材料交叉核对。Latest 页面返回旧缓存，未完成该栏目的实时全量核验。"
+      "公开首页和部分索引可读，Latest 返回旧缓存。部分原站正文访问受限，分别以署名转载、官网公开摘要、索引或官方材料核对。没有确认限制原因的页面不标为确定付费。"
     ],
     [
-      "主要经济与资本市场",
-      "检查了央行、通胀、就业、股票债券外汇、商品与能源、财报、首次公开募股、融资、并购和破产。收录美国银行处置和印度上市前市场讨论，未找到独立核实且有重大新增的 IPO 或财报。"
+      "资本市场",
+      "检查了重大 IPO、融资、并购、财报、监管和破产。重点收录印度钢管交易反馈、英国水务救助、巴西银行案和韩国稳定基金讨论。未纳入窗口外已报道的大额制药及网络安全交易。"
     ],
     [
-      "政治、环境与公共卫生",
-      "核对了组阁、战争、亚洲选举、贸易、稀土污染、艾奥瓦环境初测和加州地震。未找到可核实且达到本期收录标准的新科学突破。"
+      "经济、科技与公共事务",
+      "检查了就业、通胀、央行、债券、外汇、商品、科技、气候、公共卫生与重大社会事件。美国非农及日本央行预测均标注为前瞻。"
     ],
     [
       "跨期去重",
-      "逐条对照 main 的 2026-11-28 期归档。台湾选举与黑五只写新数据，利比亚事件只补充最新表态。排除未见实质新增的上期芯片、航空破产及市场收盘旧数据。南美跨境能源项目研究报道早于本期起点，评级上调消息亦在窗口前公开。"
+      "逐条对照 2026-11-29 归档。以色列仅补充会谈和新表态，芯片仅写白宫回应及国会审视，阿尔巴尼亚仅写第二天进展。排除无实质新增的黑五销售、台湾地方选举及美国银行接管旧闻。"
     ],
     [
-      "时间规则",
-      "覆盖纽约 11 月 27 日 17:30 至 28 日 17:30，折合北京 11 月 28 日 06:30 至 29 日 06:30。文内来源时间使用 UTC，未单列发布日期与更新时间时记录可核对的页面时间。"
+      "时间核验",
+      "纽约 11 月 28 日 17:30 至 29 日 17:30，折合北京 11 月 29 日 06:30 至 30 日 06:30。实时稿仅采用能定位到窗口内的数据，未单列更新时间则注明可见页面时间。"
     ]
   ],
-  "disclaimer": "报道以纽约时间 17:30 截稿。原站访问受限内容仅收录已核验的摘要或转载所支持的事实，战场数字注明出处。",
-  "editorNote": "本期每条头条在正文中交代前因后果和术语，文末新闻分析保留一句。来源链接保留原题，部分彭博内容附可读替代来源。"
+  "disclaimer": "报道以纽约时间 17:30 截稿。选举数字为截稿窗口内的计票快照。匿名信源、各方声明和市场预测均标注出处。",
+  "editorNote": "以新闻正文交代前因、后果及关键术语，每条头条用一句独立的「新闻分析」收束。部分来源因访问限制附可核对的替代链接。"
 }
