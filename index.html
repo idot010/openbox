@@ -130,6 +130,9 @@
   .filterbar button { font-size: 14px; padding: 10px 14px; }
 }
 
+.edition-explainer{display:inline-flex;align-items:center;gap:.5em;padding:7px 12px;border:1px solid var(--green);color:var(--green);font-size:13px;font-weight:650;text-decoration:none}
+.edition-explainer:hover,.edition-explainer:focus-visible{background:#edf4ee}
+.edition-explainer[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -144,7 +147,7 @@
 <a href="#top-stories">今日头条 <span>01</span></a><a href="#reuters">路透社专题 <span>02</span></a><a href="#bloomberg">彭博社专题 <span>03</span></a><a href="#briefs">全球快讯 <span>04</span></a><a href="#trends">五大趋势 <span>05</span></a><a href="#methodology">编辑与核查 <span>06</span></a>
 </nav><div class="rail-news"><span class="pill">DAILY ARCHIVE</span><strong style="margin-top:16px">每一天，<br>看清世界的脉络。</strong><p>按日期回看每日国际政治、经济、商业与科技要闻。</p><label class="side-eyebrow" for="archive-select">历史期刊</label><select class="archive-select" id="archive-select" aria-label="选择历史日期"><option value="2026-11-18">2026 / 11 / 18</option></select></div></div></aside>
 <main class="main">
-<section class="hero" id="hero"><div class="kicker">THE BIG PICTURE · TODAY IN FOCUS</div><h1 id="hero-title">资本热潮与大国博弈，正在重塑全球秩序。</h1><p class="dek" id="hero-dek">每日全球大事，一次读懂。</p><div class="hero-meta"><span class="outline-pill" id="hero-date">2026年11月18日</span><span class="outline-pill" id="hero-coverage">过去24小时</span><span class="hero-serial" id="hero-serial">VOL. 001</span></div></section>
+<section class="hero" id="hero"><div class="kicker">THE BIG PICTURE · TODAY IN FOCUS</div><h1 id="hero-title">资本热潮与大国博弈，正在重塑全球秩序。</h1><p class="dek" id="hero-dek">每日全球大事，一次读懂。</p><div class="hero-meta"><span class="outline-pill" id="hero-date">2026年11月18日</span><span class="outline-pill" id="hero-coverage">过去24小时</span><span class="hero-serial" id="hero-serial">VOL. 001</span><a class="edition-explainer" id="edition-explainer" hidden>阅读本期深度解读 <span aria-hidden="true">↗</span></a></div></section>
 <div class="archive-mobile" style="display:none"><label for="mobile-archive">历史简报</label><select class="archive-select" id="mobile-archive"><option value="2026-11-18">2026 / 11 / 18</option></select></div>
 <div class="stat-grid" id="stats"><div class="stat"><strong>$81.31B</strong><span>Anthropic 公开 IPO 募资</span></div><div class="stat"><strong>€45B</strong><span>欧盟拟议乌克兰贷款</span></div><div class="stat"><strong>3</strong><span>中美俄三方会谈</span></div></div>
 <div class="toolbar"><div class="filterbar" id="filters" aria-label="按内容类型筛选"><button class="selected" data-filter="all">全部</button><button data-filter="top">头条</button><button data-filter="reuters">路透社</button><button data-filter="bloomberg">彭博社</button><button data-filter="brief">快讯</button><button data-filter="trends">趋势</button></div><label class="search-wrap" aria-label="搜索新闻"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"/></svg><input id="search" placeholder="搜索关键词 / 事件" autocomplete="off"/><kbd>⌘ K</kbd></label></div>
@@ -181,6 +184,7 @@ function articleCard(s,i,feat=false){
 }
 function briefCard(s){return `<article class="brief-item" data-id="${esc(s.id)}" data-search="${esc([s.title,s.summary,s.fullBody,s.category,s.source].join(' ')).toLowerCase()}"><div class="story-category">${esc(s.category)}</div><h3>${esc(s.title)}</h3>${bodyHTML(s.fullBody||s.summary)}${sourceLinks(s)}</article>`}
 function render(data){DATA=data;document.title=`经纬 · ${data.dateLabel}全球新闻简报`;const issue=data.issue||'VOL. —';$('header-date').textContent=data.date.replaceAll('-','.');$('hero-title').textContent=data.headline;$('hero-dek').textContent=data.dek;$('hero-date').textContent=data.dateLabel;$('hero-coverage').textContent=data.coverage;$('hero-serial').textContent=issue;$('footer-date').textContent=`${data.date.replaceAll('-','.')} · ${issue}`;$('disclaimer').textContent=data.disclaimer||'';
+void updateExplainer(data);
 $('stats').innerHTML=(data.spotlight||[]).map(v=>`<div class="stat"><strong>${esc(v[0])}</strong><span>${esc(v[1])}</span></div>`).join('');
 for(const sec of ['top','reuters','bloomberg','brief']){const ss=data.stories.filter(s=>s.section===sec);$("list-"+sec).innerHTML=ss.map((s,i)=>sec==='brief'?briefCard(s):articleCard(s,i,sec==='top'&&i===0)).join('')}
 $('trend-grid').innerHTML=(data.trends||[]).map((t,i)=>`<article class="trend" data-search="${esc([t.title,t.body,t.fullBody,t.watch].join(' ')).toLowerCase()}"><span class="trend-number">0${i+1} / THE BIG PICTURE</span><h3>${esc(t.title)}</h3>${bodyHTML(t.fullBody||t.body)}<div class="watch"><strong>接下来观察：</strong>${esc(t.watch)}</div></article>`).join('');
@@ -204,6 +208,19 @@ function applyFilter(){
 }
 $('filters').addEventListener('click',ev=>{const btn=ev.target.closest('[data-filter]');if(!btn)return;filter=btn.dataset.filter;$('filters').querySelectorAll('button').forEach(b=>{b.classList.toggle('selected',b===btn);b.setAttribute('aria-pressed',String(b===btn))});applyFilter()});$('search').addEventListener('input',ev=>{q=ev.target.value.trim().toLowerCase();applyFilter()});document.addEventListener('keydown',ev=>{if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==='k'){ev.preventDefault();$('search').focus();$('search').select()}if(ev.key==='Escape'&&document.activeElement===$('search')){ $('search').value='';q='';applyFilter();$('search').blur()}});
 function showToast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800)}
+async function updateExplainer(edition){
+  const link=$('edition-explainer');
+  link.hidden=true;
+  link.removeAttribute('href');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(edition.date))return;
+  const path=`./explainer-${edition.date}.html`;
+  try{
+    const response=await fetch(path,{method:'HEAD'});
+    if(DATA!==edition||!response.ok)return;
+    link.href=path;
+    link.hidden=false;
+  }catch{}
+}
 async function getJson(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw new Error(`HTTP ${r.status}`);return await r.json()}
 async function selectDate(date,replace=false){if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return;try{const data=date===DATA.date?DATA:await getJson(`./data/archive/${date}.json`);render(data);let url=new URL(location.href);url.searchParams.set('date',date);if(replace)history.replaceState({},'',url);else history.pushState({},'',url);$('archive-select').value=date;$('mobile-archive').value=date;window.scrollTo({top:0,behavior:'smooth'})}catch(e){showToast('暂时无法载入该期简报')}}
 async function loadArchives(){try{const archive=await getJson('./data/archive/index.json');for(const id of ['archive-select','mobile-archive']){$(id).innerHTML=archive.map(x=>`<option value="${esc(x.date)}">${esc(x.label)}</option>`).join('');$(id).value=DATA.date}}catch{}for(const id of ['archive-select','mobile-archive']){$(id).addEventListener('change',ev=>selectDate(ev.target.value))}}
