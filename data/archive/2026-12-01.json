@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "dateLabel": "2026年12月1日 · 星期二",
+  "issue": "VOL. 013",
+  "edition": "第 013 期",
+  "coverage": "纽约 11 月 29 日 17:30 至 30 日 17:30（EST） · 北京 11 月 30 日 06:30 至 12 月 1 日 06:30",
+  "updatedAt": "2026-12-01T06:30:00+08:00",
+  "headline": "全球每日新闻简报｜2026年12月01日",
+  "dek": "美国提醒企业重估在华经营风险，西班牙选举进入组阁谈判。Anthropic 将模型预训练推迟到1月，印度经济增长略超预期，美国天然气基础设施则迎来一笔含债务估值133亿美元的交易。",
+  "spotlight": [
+    [
+      "7.9%",
+      "印度第三季度实际经济同比增长"
+    ],
+    [
+      "133亿美元",
+      "Targa 拟收购 Kinetik 含净债务交易估值"
+    ],
+    [
+      "14天",
+      "Anthropic 新模型参与后续研发前的最低等待期"
+    ]
+  ],
+  "stories": [
+    {
+      "id": "us-china-advisory",
+      "section": "top",
+      "category": "国际政治",
+      "title": "美国提醒企业评估在华经营风险，点名中国六项新规",
+      "summary": "美国政府11月30日发布商业提示，提醒在华运营、采购或投资的美国企业评估合规和供应链风险。美方点名中国国务院自4月以来发布的六项规定，列举企业与员工可能面临的资产扣押、出入境限制或刑事追诉风险。",
+      "fullBody": "美国政府11月30日发布商业提示，提醒在华运营、采购或投资的美国企业评估合规和供应链风险。美方点名中国国务院自4月以来发布的六项规定，列举企业与员工可能面临的资产扣押、出入境限制或刑事追诉风险。\n\n商业提示是对企业的风险告知。它本身没有加征关税或新增制裁，列出的后果属于美方的风险判断，也不能据此认定个别企业已经遇到执法行动。对跨国公司而言，一个现实问题是同一笔采购如何同时符合两国要求。两国领导人计划在迈阿密会面，后续可核对中国主管部门回应以及企业是否调整采购。\n\n新闻分析\n\n这份提示可能让美国企业把在华采购的合规成本纳入供应商选择。\n\n报道时间与核验　路透11月30日20:08 UTC刊发。彭博法律版同日报道。风险描述归于美方。",
+      "why": "",
+      "source": "Reuters / Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · US issues advisory saying China is riskier for business",
+          "url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/"
+        },
+        {
+          "label": "Bloomberg · US Warns on Rising China Risks as New Rules Target Supply Chains",
+          "url": "https://news.bloomberglaw.com/international-trade/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "spain-coalition",
+      "section": "top",
+      "category": "国际政治",
+      "title": "西班牙极右翼公布组阁条件，桑切斯辞去党魁和议员职务",
+      "summary": "西班牙大选后，极右翼政党 Vox 于11月30日公开提出组阁条件，包括驱逐无合法居留身份的移民、调整公共服务优先次序和减税。看守首相桑切斯宣布辞去社会党党魁和议员职务。",
+      "fullBody": "西班牙大选后，极右翼政党 Vox 于11月30日公开提出组阁条件，包括驱逐无合法居留身份的移民、调整公共服务优先次序和减税。看守首相桑切斯宣布辞去社会党党魁和议员职务。\n\n上期已经报道保守派领先和极右翼席位增长。本期的进展是 Vox 开出支持组阁的条件，且落败阵营出现领导层变动。组阁是政党在议会争取足够支持、组成政府的过程。此次提出的移民和税收主张仍需经过谈判，能否进入联合执政协议还有待确认。\n\n新闻分析\n\nVox 能否将席位优势转化为政策，要看保守派愿意在组阁谈判中接受哪些条件。\n\n报道时间与核验　路透11月30日10:07 UTC刊发。组阁条件属于党派主张。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "持续关注",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Spain’s conservatives win election, far-right surge reverberates across Europe",
+          "url": "https://www.reuters.com/world/europe/spains-conservatives-win-election-far-right-surge-reverberates-across-europe-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "anthropic-delay",
+      "section": "top",
+      "category": "科技与 AI",
+      "title": "Anthropic 将下一款模型的预训练推迟到1月，并设两周等待期",
+      "summary": "Anthropic 首席执行官达里奥·阿莫代伊11月30日宣布，把原拟11月启动的下一代模型预训练延至1月，至少推迟六周。预训练是让模型从大量数据中形成基本能力的阶段，启动时间和产品上市时间是两回事。",
+      "fullBody": "Anthropic 首席执行官达里奥·阿莫代伊11月30日宣布，把原拟11月启动的下一代模型预训练延至1月，至少推迟六周。预训练是让模型从大量数据中形成基本能力的阶段，启动时间和产品上市时间是两回事。\n\n这家公司还规定，新一代模型至少等待14天，才会用它协助改进后续模型。用现有模型协助研发下一代，有可能缩短研发与安全评估之间的时间。阿莫代伊建议行业采用60至90天的等待期，该期限属于倡议。公司规定的实际等待时间也可能随安全评估结果延长。\n\n新闻分析\n\n两周等待期能否留出有效的安全复核时间，取决于测试结果是否能约束实际研发进度。\n\n报道时间与核验　路透11月30日13:57 UTC刊发。彭博同日可核公开摘要及法律版。公司政策核对首席执行官原文。",
+      "why": "",
+      "source": "Reuters / Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Anthropic to adopt waiting period before using frontier AI to improve future AI models",
+          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+        },
+        {
+          "label": "Bloomberg · Anthropic Delays New Model, Urges Rules to Slow AI Development",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
+        },
+        {
+          "label": "公司原文 · We must pace the frontier, part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "india-gdp",
+      "section": "top",
+      "category": "宏观经济",
+      "title": "印度实际经济同比增长7.9%，投资和制造业增速高于整体",
+      "summary": "印度11月30日公布，7月至9月实际国内生产总值同比增长7.9%，高于上一季的7.8%和路透调查中值7.6%。实际国内生产总值剔除价格变动，衡量经济产出的变化。",
+      "fullBody": "印度11月30日公布，7月至9月实际国内生产总值同比增长7.9%，高于上一季的7.8%和路透调查中值7.6%。实际国内生产总值剔除价格变动，衡量经济产出的变化。\n\n私人消费同比增长7.1%，投资增长10.4%，制造业增长9.3%。这三个数字分别反映家庭支出、资本投入与行业产出，不能相加。两家媒体都关注经济增长如何改变印度央行对通胀的判断。增长数据本身没有决定下一次利率变化，仍需等待通胀数据和央行声明。\n\n新闻分析\n\n如果需求继续偏强，印度央行在通胀尚未回稳时调整利率的压力会增加。\n\n报道时间与核验　路透11月30日10:37 UTC刊发。彭博同日，可核官网标题和公开资料。增长为实际同比。",
+      "why": "",
+      "source": "Reuters / Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · India’s GDP grows 7.9% in July-September",
+          "url": "https://www.reuters.com/world/india/indias-gdp-grows-79-july-september-2026-11-30/"
+        },
+        {
+          "label": "Bloomberg · India Economy Powers Ahead as RBI Prepares to Raise Rates Again",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-economy-powers-ahead-as-rbi-prepares-to-raise-rates-again"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "targa-kinetik",
+      "section": "top",
+      "category": "能源与交易",
+      "title": "Targa 拟收购 Kinetik，含净债务交易估值约133亿美元",
+      "summary": "美国天然气基础设施公司 Targa Resources 于11月30日宣布收购同行 Kinetik。133亿美元是含约41亿美元净债务的交易估值，路透计算的股权价值约为90.9亿美元。按11月25日股价计算，现金和股票对价合计约为每股或单位56美元。",
+      "fullBody": "美国天然气基础设施公司 Targa Resources 于11月30日宣布收购同行 Kinetik。133亿美元是含约41亿美元净债务的交易估值，路透计算的股权价值约为90.9亿美元。按11月25日股价计算，现金和股票对价合计约为每股或单位56美元。\n\n两家企业经营的是天然气从井口汇集、加工再送入管线的业务，业内称为中游。Kinetik 为交易带来约4,000英里管道及每日约28亿立方英尺的处理能力。Targa 因此可扩大在二叠纪盆地特拉华产区的网络。公司预计2027年第一季度完成，交割仍取决于相关条件。\n\n新闻分析\n\n收购会扩大 Targa 在美国主要产区向天然气生产商提供处理和运输服务的能力。\n\n报道时间与核验　路透11月30日11:50 UTC刊发。交易已宣布，预计交割时间来自企业。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Targa Resources to acquire Kinetik in $13.3 billion deal to expand Permian gas footprint",
+          "url": "https://www.reuters.com/legal/litigation/targa-resources-acquire-kinetik-133-billion-deal-expand-permian-gas-footprint-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "lung-cancer",
+      "section": "top",
+      "category": "医疗健康",
+      "title": "康方授权肺癌药在全球三期试验降低疾病进展或死亡风险",
+      "summary": "Summit Therapeutics 于11月30日公布，来自康方生物授权的依沃西单抗联合化疗，与 Keytruda 联合化疗相比，在晚期鳞状非小细胞肺癌一线治疗的全球三期试验中，将疾病进展或死亡的相对风险降低约30%。一线治疗是这类患者确诊后首先采用的治疗方案，三期试验用于大规模评估疗效和安全性。",
+      "fullBody": "Summit Therapeutics 于11月30日公布，来自康方生物授权的依沃西单抗联合化疗，与 Keytruda 联合化疗相比，在晚期鳞状非小细胞肺癌一线治疗的全球三期试验中，将疾病进展或死亡的相对风险降低约30%。一线治疗是这类患者确诊后首先采用的治疗方案，三期试验用于大规模评估疗效和安全性。\n\n这里的30%是按试验比较得出的相对风险降幅，不能理解为每100名患者已有30人免于死亡。总生存期结果仍需继续观察，试验也报告了较高的不良反应负担。监管者还要综合评估患者延缓病情恶化所获益处与副作用。\n\n新闻分析\n\n能否延长患者寿命，是判断这项阶段性疗效能否改变用药选择的下一道关口。\n\n报道时间与核验　路透11月30日12:30 UTC刊发。彭博资本市场版同日报道。结果来自公司披露，适用范围限于试验人群。",
+      "why": "",
+      "source": "Reuters / Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Summit’s lung cancer drug cuts risk of disease progression in late-stage trial",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/summits-lung-cancer-drug-cuts-risk-disease-progression-late-stage-trial-2026-11-30/"
+        },
+        {
+          "label": "Bloomberg · Summit Soars After Cancer Drug Tops Keytruda in Late Trial",
+          "url": "https://news.bloomberglaw.com/capital-markets/summit-soars-after-cancer-drug-tops-keytruda-in-late-trial-3"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "nvidia-oversight",
+      "section": "top",
+      "category": "科技与 AI",
+      "title": "英伟达细化芯片合规架构，众议院称黄仁勋将宣誓答询",
+      "summary": "英伟达11月30日披露，其合规负责人将同时向首席执行官黄仁勋及董事会汇报，另外三项监督职能向首席执行官汇报。美国众议院外交事务委员会发言人同日告知路透，黄仁勋周二将参加闭门问询，并在宣誓后作答。",
+      "fullBody": "英伟达11月30日披露，其合规负责人将同时向首席执行官黄仁勋及董事会汇报，另外三项监督职能向首席执行官汇报。美国众议院外交事务委员会发言人同日告知路透，黄仁勋周二将参加闭门问询，并在宣誓后作答。\n\n上期已报道拟设监督机制，本期新增的是汇报关系和问询形式。合规机制用来核查企业是否遵守芯片出口规则，汇报关系关系到发现问题后能否越过管理层呈报董事会。国会问询仍未举行，其形式本身也不能证明违规。委员会公开说明及企业披露可为下一步核验提供依据。\n\n新闻分析\n\n董事会能否独立收到合规发现，将影响新监督安排的实际约束力。\n\n报道时间与核验　路透11月30日14:06及22:16 UTC分别刊发。问询形式由委员会发言人确认。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "持续关注",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Nvidia to deploy tracking tools to curb chip smuggling",
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+        },
+        {
+          "label": "Reuters · Nvidia CEO Jensen Huang’s congressional interview to be under oath",
+          "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "kim-china",
+      "section": "top",
+      "category": "亚洲外交",
+      "title": "朝鲜官媒称金正恩乘火车赴华，中方定性为国事访问",
+      "summary": "朝鲜中央通讯社在当地时间12月1日报道，金正恩应习近平邀请，于11月30日晚乘火车启程赴中国。新华社称此行为国事访问。国事访问意味着正式的外交接待，与此前一些非正式访问的称谓不同。",
+      "fullBody": "朝鲜中央通讯社在当地时间12月1日报道，金正恩应习近平邀请，于11月30日晚乘火车启程赴中国。新华社称此行为国事访问。国事访问意味着正式的外交接待，与此前一些非正式访问的称谓不同。\n\n截至纽约截稿，公开信息确认了行程和邀请方，双方尚未公布这次会谈的详细议程或成果。观察重点是会后是否有联合公报，以及是否公布具体双边安排。\n\n新闻分析\n\n此次访问的政策分量，要看会后公布的具体合作安排。\n\n报道时间与核验　路透11月30日21:20 UTC刊发。出发由朝鲜官媒披露，中方确认访问性质。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · North Korea’s Kim Jong Un leaves for China visit, KCNA reports",
+          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "ukraine-nato",
+      "section": "reuters",
+      "category": "国际政治",
+      "title": "泽连斯基称乌方与北约讨论具体安全保障",
+      "summary": "11月30日，乌克兰总统泽连斯基说，他在基辅与北约欧洲盟军最高司令亚历克苏斯·格林克维奇将军和欧盟代表讨论了具体安全保障。安全保障指停火或协议达成后，各方会如何处理再次遭袭等情形的承诺。各方尚未公开有约束力的条款。",
+      "fullBody": "11月30日，乌克兰总统泽连斯基说，他在基辅与北约欧洲盟军最高司令亚历克苏斯·格林克维奇将军和欧盟代表讨论了具体安全保障。安全保障指停火或协议达成后，各方会如何处理再次遭袭等情形的承诺。各方尚未公开有约束力的条款。\n\n报道时间与核验　路透11月30日17:52 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "持续关注",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Ukraine’s Zelenskiy warns of new Russian attacks",
+          "url": "https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "gaza-force",
+      "section": "reuters",
+      "category": "国际政治",
+      "title": "消息人士称加沙外国先遣人员最快明年1月进入",
+      "summary": "路透11月30日援引三名知情人士称，加沙国际稳定部队的先遣人员最快可能在2027年1月进入。这支拟议部队旨在协助维持停火后的安全安排。上期报道了有限的批准进展，本期新增的是时间线索，参与国和部署日期仍待确认。",
+      "fullBody": "路透11月30日援引三名知情人士称，加沙国际稳定部队的先遣人员最快可能在2027年1月进入。这支拟议部队旨在协助维持停火后的安全安排。上期报道了有限的批准进展，本期新增的是时间线索，参与国和部署日期仍待确认。\n\n报道时间与核验　路透11月30日11:42 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "持续关注",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+          "url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "duterte-icc",
+      "section": "reuters",
+      "category": "司法",
+      "title": "菲律宾前总统杜特尔特在国际刑事法院受审",
+      "summary": "国际刑事法院11月30日开始审理前总统罗德里戈·杜特尔特案，他对三项反人类罪指控作无罪答辩。指控涉及其禁毒行动中逾80起杀人事件。该数字对应本案指控范围，相关事实仍待法庭审理。",
+      "fullBody": "国际刑事法院11月30日开始审理前总统罗德里戈·杜特尔特案，他对三项反人类罪指控作无罪答辩。指控涉及其禁毒行动中逾80起杀人事件。该数字对应本案指控范围，相关事实仍待法庭审理。\n\n报道时间与核验　路透11月30日00:02（当天报道包含开庭进展） UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Ex-Philippine leader Duterte faces ICC murder trial",
+          "url": "https://www.reuters.com/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "china-pmi",
+      "section": "reuters",
+      "category": "宏观经济",
+      "title": "中国制造业调查指数小幅回升，新订单继续承压",
+      "summary": "中国11月30日公布11月制造业采购经理指数为49.4，10月为49.3。该指数由企业问卷汇总，低于50表示受访企业整体景气较上月偏弱。生产分项回到扩张区间，新订单和出口订单则继续走弱。",
+      "fullBody": "中国11月30日公布11月制造业采购经理指数为49.4，10月为49.3。该指数由企业问卷汇总，低于50表示受访企业整体景气较上月偏弱。生产分项回到扩张区间，新订单和出口订单则继续走弱。\n\n报道时间与核验　路透11月30日01:38 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · China’s factory activity remains in contraction in November",
+          "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/"
+        },
+        {
+          "label": "中国政府网 · 官方统计发布",
+          "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "wall-street-close",
+      "section": "reuters",
+      "category": "金融市场",
+      "title": "美股收盘反弹，纳指涨1.45%但11月累计下跌3.8%",
+      "summary": "纽约11月30日收盘，标普500涨0.65%，纳指涨1.45%，道指涨0.10%。Alphabet 涨约7%，Anthropic 涨约16%，收于106.45美元。单日反弹后，标普500和纳指11月仍分别下跌约3.1%和3.8%。",
+      "fullBody": "纽约11月30日收盘，标普500涨0.65%，纳指涨1.45%，道指涨0.10%。Alphabet 涨约7%，Anthropic 涨约16%，收于106.45美元。单日反弹后，标普500和纳指11月仍分别下跌约3.1%和3.8%。\n\n报道时间与核验　路透11月30日10:34（起稿，收盘数据取自更新稿） UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Wall St futures rise as AI trade steadies after volatile run",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "mexico-earthquake",
+      "section": "reuters",
+      "category": "灾害",
+      "title": "墨西哥南部发生6.8级地震，炼厂部分设备预防性停运",
+      "summary": "美国地质调查局测得11月30日墨西哥恰帕斯州地震震级为6.8级，深约145公里，首都警报亦被触发。萨利纳克鲁斯炼厂部分设备预防性暂停运行。最初报告没有确认重大破坏，损失情况仍待检查。",
+      "fullBody": "美国地质调查局测得11月30日墨西哥恰帕斯州地震震级为6.8级，深约145公里，首都警报亦被触发。萨利纳克鲁斯炼厂部分设备预防性暂停运行。最初报告没有确认重大破坏，损失情况仍待检查。\n\n报道时间与核验　路透11月30日13:51 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Magnitude 6.8 quake hits southern Mexico, triggering seismic alarm in capital",
+          "url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "lv-ceo",
+      "section": "reuters",
+      "category": "企业",
+      "title": "路易威登任命 Damien Bertrand 为全球首席执行官",
+      "summary": "LVMH 11月30日宣布，Damien Bertrand 将从2027年1月1日起出任路易威登首席执行官，现任 Pietro Beccari 将留任董事长。变动涉及品牌全球经营与董事会领导分工。公司公告确认了人事安排。",
+      "fullBody": "LVMH 11月30日宣布，Damien Bertrand 将从2027年1月1日起出任路易威登首席执行官，现任 Pietro Beccari 将留任董事长。变动涉及品牌全球经营与董事会领导分工。公司公告确认了人事安排。\n\n报道时间与核验　路透11月30日16:58 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Louis Vuitton CEO Pietro Beccari to step down, LVMH says",
+          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "eu-cloud-dma",
+      "section": "reuters",
+      "category": "科技监管",
+      "title": "消息人士称欧盟拟对亚马逊和微软云业务适用平台规则",
+      "summary": "路透11月30日援引两名消息人士称，欧盟拟将亚马逊和微软的云业务纳入《数字市场法》的守门人规则。守门人是对用户与企业进入市场有显著影响的平台，规则可能涉及公平竞争和客户切换供应商。正式决定及具体义务仍待公布。",
+      "fullBody": "路透11月30日援引两名消息人士称，欧盟拟将亚马逊和微软的云业务纳入《数字市场法》的守门人规则。守门人是对用户与企业进入市场有显著影响的平台，规则可能涉及公平竞争和客户切换供应商。正式决定及具体义务仍待公布。\n\n报道时间与核验　路透11月30日16:43 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "defence-bank",
+      "section": "reuters",
+      "category": "国际金融",
+      "title": "九国在卢森堡签署国防银行章程，初始资本约40亿欧元",
+      "summary": "九国于11月30日在卢森堡成立拟为国防采购和相关企业提供融资的多边银行，加拿大在内。初始资本约40亿欧元，长期目标为1,000亿欧元，后者属于筹资目标。其他创始成员仍可在2027年1月前加入。",
+      "fullBody": "九国于11月30日在卢森堡成立拟为国防采购和相关企业提供融资的多边银行，加拿大在内。初始资本约40亿欧元，长期目标为1,000亿欧元，后者属于筹资目标。其他创始成员仍可在2027年1月前加入。\n\n报道时间与核验　路透11月30日15:41 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Global defence bank launched, other nations given extra time to join",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "south-africa-water",
+      "section": "reuters",
+      "category": "气候与农业",
+      "title": "南非西开普实施限水，柑橘种植用水承压",
+      "summary": "南非西开普部分用水自12月1日起受限，灌溉配额削减15%，生活和工业用水配额削减7%。干旱下灌溉量减少可能影响果实大小和可出口的比例，实际影响仍取决于天气和减量持续多久。",
+      "fullBody": "南非西开普部分用水自12月1日起受限，灌溉配额削减15%，生活和工业用水配额削减7%。干旱下灌溉量减少可能影响果实大小和可出口的比例，实际影响仍取决于天气和减量持续多久。\n\n报道时间与核验　路透11月30日07:09 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · South Africa’s water rationing squeezes Western Cape citrus farmers",
+          "url": "https://www.reuters.com/business/environment/south-africas-water-rationing-squeezes-western-cape-citrus-farmers-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "svb-review",
+      "section": "reuters",
+      "category": "金融监管",
+      "title": "顾问复盘硅谷银行倒闭，指监管部门早知风险但处置不足",
+      "summary": "路透11月30日报道，受美联储委托的顾问对硅谷银行2023年倒闭作出复盘，认为监管人员事先掌握了部分风险却未充分处理。本次新增信息是复盘结果。后续可查监管部门是否据此调整发现问题后的升级和处置程序。",
+      "fullBody": "路透11月30日报道，受美联储委托的顾问对硅谷银行2023年倒闭作出复盘，认为监管人员事先掌握了部分风险却未充分处理。本次新增信息是复盘结果。后续可查监管部门是否据此调整发现问题后的升级和处置程序。\n\n报道时间与核验　路透11月30日21:55 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Fed-hired consultant provides deeper look into Silicon Valley Bank’s failure",
+          "url": "https://www.reuters.com/legal/transactional/fed-hired-consultant-provides-deeper-look-into-silicon-valley-banks-failure-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "crux-loan",
+      "section": "bloomberg",
+      "category": "AI 与融资",
+      "title": "Crux AI 据报寻求把芯片贷款扩大到290亿美元",
+      "summary": "彭博11月30日援引知情人士称，由黑石与 Alphabet 参与支持的 Crux AI 寻求把现有约220亿美元的芯片贷款扩大至最多290亿美元。拟增加约70亿美元，新增规模属于方案，是否落实取决于出资方。",
+      "fullBody": "彭博11月30日援引知情人士称，由黑石与 Alphabet 参与支持的 Crux AI 寻求把现有约220亿美元的芯片贷款扩大至最多290亿美元。拟增加约70亿美元，新增规模属于方案，是否落实取决于出资方。\n\n报道时间与核验　彭博11月30日可核官网标题及署名转载。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · Blackstone-Backed Crux AI Aims to Boost Chip Loan to $29 Billion",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion"
+        },
+        {
+          "label": "公开转载",
+          "url": "https://www.investing.com/news/stock-market-news/crux-ai-seeks-to-expand-22b-ai-chips-loan-to-29b--report-5056603"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "core-bridge",
+      "section": "bloomberg",
+      "category": "AI 与融资",
+      "title": "Core Scientific 获11亿美元过桥贷款，用于数据中心",
+      "summary": "Core Scientific 已取得11亿美元过桥贷款。过桥贷款是长期融资到位前先填补资金缺口的短期借款，公司预计在2027年初安排债券融资。取得短期资金使项目可继续支出，长期借款条件仍待明确。",
+      "fullBody": "Core Scientific 已取得11亿美元过桥贷款。过桥贷款是长期融资到位前先填补资金缺口的短期借款，公司预计在2027年初安排债券融资。取得短期资金使项目可继续支出，长期借款条件仍待明确。\n\n报道时间与核验　彭博11月30日17:11 UTC，核对署名转载。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers"
+        },
+        {
+          "label": "Yahoo Finance · 公开转载",
+          "url": "https://ca.finance.yahoo.com/news/core-scientific-gets-1-1-171133978.html"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "australia-housing",
+      "section": "bloomberg",
+      "category": "宏观经济",
+      "title": "澳大利亚住宅价格11月下跌1.7%，较4月高点低8.5%",
+      "summary": "Cotality 在澳大利亚当地12月1日公布，全国住宅价值指数11月环比下跌1.7%，10月修正后下跌1.4%，目前比4月高点低8.5%。这轮走势为上世纪80年代中期以来最弱的一轮。利率和税制变化影响买方负担，单靠全国指数无法判断每座城市的跌幅。",
+      "fullBody": "Cotality 在澳大利亚当地12月1日公布，全国住宅价值指数11月环比下跌1.7%，10月修正后下跌1.4%，目前比4月高点低8.5%。这轮走势为上世纪80年代中期以来最弱的一轮。利率和税制变化影响买方负担，单靠全国指数无法判断每座城市的跌幅。\n\n报道时间与核验　彭博11月30日核对官网公开标题及路透同期数据。",
+      "why": "",
+      "source": "Reuters / Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · Australia Suffering Worst Housing Market Downturn Since 1980s",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/australia-suffering-worst-housing-market-downturn-since-1980s"
+        },
+        {
+          "label": "Reuters · Australian housing market suffers its worst downturn in four decades",
+          "url": "https://www.reuters.com/world/asia-pacific/australian-housing-market-suffers-its-worst-downturn-four-decades-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "copper",
+      "section": "bloomberg",
+      "category": "大宗商品",
+      "title": "伦铜盘中约每吨12,125美元，11月跌幅接近14%",
+      "summary": "彭博报道，截至纽约时间11月30日12:21，伦敦金属交易所铜价约每吨12,125美元，盘中跌1%，当时11月累计跌幅约14%。这些是盘中数据。美元走强时，使用其他货币的买家通常要付出更高的本币成本，后续还要结合库存和需求变化判断。",
+      "fullBody": "彭博报道，截至纽约时间11月30日12:21，伦敦金属交易所铜价约每吨12,125美元，盘中跌1%，当时11月累计跌幅约14%。这些是盘中数据。美元走强时，使用其他货币的买家通常要付出更高的本币成本，后续还要结合库存和需求变化判断。\n\n报道时间与核验　彭博11月30日核对公开署名转载，盘中报价时间为17:21 UTC。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · Copper market update",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/copper-extends-gains-after-last-week-s-surge-from-11-month-low"
+        },
+        {
+          "label": "Livemint · Copper posts worst month since 2011 as dollar adds to pressure",
+          "url": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "brazil-jobs",
+      "section": "bloomberg",
+      "category": "宏观经济",
+      "title": "巴西10月正式岗位新增为近十年同期最低",
+      "summary": "彭博报道，巴西10月正式岗位新增降至近十年来10月同期最低。正式岗位属于依法登记的就业，该统计无法涵盖全部非正规工作。高利率会增加企业扩张成本，公开摘要不足以据此计算它对招聘下降的贡献。",
+      "fullBody": "彭博报道，巴西10月正式岗位新增降至近十年来10月同期最低。正式岗位属于依法登记的就业，该统计无法涵盖全部非正规工作。高利率会增加企业扩张成本，公开摘要不足以据此计算它对招聘下降的贡献。\n\n报道时间与核验　彭博11月30日17:50 UTC，可核公开索引摘要。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · Brazil’s Job Creation Plunges as Central Bank Keeps Rates High",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/brazil-s-job-creation-plunges-as-central-bank-keep-rates-high"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "germany-renewables",
+      "section": "bloomberg",
+      "category": "能源政策",
+      "title": "德国执政联盟就可再生能源补贴改革达成原则共识",
+      "summary": "德国执政联盟就改革可再生能源补贴达成原则共识。补贴条件影响开发商测算电站收入和吸引融资的能力，具体哪些项目适用还要看正式文本。公开报道可核实政治共识，细则和实施日期待确认。",
+      "fullBody": "德国执政联盟就改革可再生能源补贴达成原则共识。补贴条件影响开发商测算电站收入和吸引融资的能力，具体哪些项目适用还要看正式文本。公开报道可核实政治共识，细则和实施日期待确认。\n\n报道时间与核验　彭博11月30日核对公开摘要。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · German Coalition Agrees on Reform of Renewable Energy Subsidies",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/german-coalition-agrees-on-reform-of-renewable-energy-subsidies"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "california-sport",
+      "section": "bloomberg",
+      "category": "社会与监管",
+      "title": "加州调查青少年体育费用及私募收购",
+      "summary": "加州启动调查，关注青少年体育成本上涨以及私募投资机构收购俱乐部等经营者的影响。私募投资机构通常从投资人处募资后收购企业，再谋求经营收益。调查会关注整合与收费是否相关，目前没有执法结论。",
+      "fullBody": "加州启动调查，关注青少年体育成本上涨以及私募投资机构收购俱乐部等经营者的影响。私募投资机构通常从投资人处募资后收购企业，再谋求经营收益。调查会关注整合与收费是否相关，目前没有执法结论。\n\n报道时间与核验　彭博11月30日18:22 UTC，核对法律版及 CBS 报道。",
+      "why": "",
+      "source": "Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · California Targets Private Equity as Youth Sports Costs Soar",
+          "url": "https://news.bloomberglaw.com/california-brief/california-targets-private-equity-as-youth-sports-costs-soar"
+        },
+        {
+          "label": "CBS News · 交叉核对",
+          "url": "https://www.cbsnews.com/news/youth-sports-costs-private-equity-california-investigation/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "spacex-contract",
+      "section": "bloomberg",
+      "category": "企业",
+      "title": "彭博称 SpaceX 等公司退出美国金穹项目一项合同竞逐",
+      "summary": "彭博援引未具名知情人士称，SpaceX 等企业从美国金穹计划的一个合同环节被移出。消息所指范围是单一环节，其余项目状态须另行确认。路透当日报道引用了彭博，消息仍待官方证实。",
+      "fullBody": "彭博援引未具名知情人士称，SpaceX 等企业从美国金穹计划的一个合同环节被移出。消息所指范围是单一环节，其余项目状态须另行确认。路透当日报道引用了彭博，消息仍待官方证实。\n\n报道时间与核验　彭博11月30日19:36 UTC，核对法律版报道。",
+      "why": "",
+      "source": "Reuters / Bloomberg",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Bloomberg · SpaceX, Other Firms Cut From Golden Dome Space Missile Defense",
+          "url": "https://news.bloomberglaw.com/ip-law/spacex-other-firms-cut-from-golden-dome-space-missile-defense"
+        },
+        {
+          "label": "Reuters · SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "iraq-opec",
+      "section": "brief",
+      "category": "能源",
+      "title": "伊拉克否认将暂停 OPEC 成员资格",
+      "summary": "路透引述知情人士报道伊拉克曾研究暂停成员资格。伊拉克石油部门否认计划退出或暂停资格。新增事实是官方否认，约每日590万桶属于消息人士所述配额诉求。",
+      "fullBody": "路透引述知情人士报道伊拉克曾研究暂停成员资格。伊拉克石油部门否认计划退出或暂停资格。新增事实是官方否认，约每日590万桶属于消息人士所述配额诉求。\n\n报道时间与核验　路透11月30日11:58 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "持续关注",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Iraq considers suspending OPEC membership amid capacity clash, sources say",
+          "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "sweden-pm",
+      "section": "brief",
+      "category": "国际政治",
+      "title": "瑞典议会批准克里斯特松再任首相",
+      "summary": "瑞典议会11月30日投票批准克里斯特松再任首相。中右翼少数政府仍需依靠瑞典民主党的支持。",
+      "fullBody": "瑞典议会11月30日投票批准克里斯特松再任首相。中右翼少数政府仍需依靠瑞典民主党的支持。\n\n报道时间与核验　路透11月30日11:38 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Swedish parliament expected to approve centre-right’s Kristersson as new prime minister",
+          "url": "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "poland-veto",
+      "section": "brief",
+      "category": "社会",
+      "title": "波兰总统否决放宽堕胎限制的法案",
+      "summary": "波兰总统11月30日否决相关法案，现有限制继续适用。议会推翻否决需要五分之三多数。",
+      "fullBody": "波兰总统11月30日否决相关法案，现有限制继续适用。议会推翻否决需要五分之三多数。\n\n报道时间与核验　路透11月30日16:46 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Polish president vetoes abortion bills, preserving near-total ban",
+          "url": "https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "tehran-power",
+      "section": "brief",
+      "category": "能源",
+      "title": "德黑兰计划每天分区轮流停电",
+      "summary": "伊朗能源供应短缺，德黑兰计划安排每次约两小时的轮流停电。措施实际影响要看执行范围与时段。",
+      "fullBody": "伊朗能源供应短缺，德黑兰计划安排每次约两小时的轮流停电。措施实际影响要看执行范围与时段。\n\n报道时间与核验　路透11月30日13:19 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Tehran plans daily power cuts as Iran faces energy shortages",
+          "url": "https://www.reuters.com/business/energy/tehran-plans-daily-power-cuts-iran-faces-energy-shortages-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "rwanda-charge",
+      "section": "brief",
+      "category": "司法",
+      "title": "从美国遣返的男子在卢旺达被控涉及1994年种族灭绝",
+      "summary": "让·莱昂纳尔·泰甘亚从美国被遣返后在基加利受到指控。案件仍待审理。",
+      "fullBody": "让·莱昂纳尔·泰甘亚从美国被遣返后在基加利受到指控。案件仍待审理。\n\n报道时间与核验　路透11月30日16:24 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Rwandan man deported from US charged in Kigali over 1994 genocide",
+          "url": "https://www.reuters.com/world/rwandan-man-deported-us-charged-kigali-over-1994-genocide-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "apple-siri",
+      "section": "brief",
+      "category": "科技",
+      "title": "苹果引入新闻出版商内容供 Siri 作答",
+      "summary": "苹果将新闻出版商的内容用于 Siri 的部分人工智能回答，并提供来源链接。后续可观察链接是否给出版商带来访问。",
+      "fullBody": "苹果将新闻出版商的内容用于 Siri 的部分人工智能回答，并提供来源链接。后续可观察链接是否给出版商带来访问。\n\n报道时间与核验　路透11月30日15:38 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Apple taps news publishers to power responses in Siri AI",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "cyber-monday",
+      "section": "brief",
+      "category": "消费",
+      "title": "Adobe 预计美国网络星期一线上销售超150亿美元",
+      "summary": "Adobe Analytics 预计11月30日销售额达152亿至157亿美元，同比增长约7%至10%。这是当日预测，最终销售还有待统计。",
+      "fullBody": "Adobe Analytics 预计11月30日销售额达152亿至157亿美元，同比增长约7%至10%。这是当日预测，最终销售还有待统计。\n\n报道时间与核验　路透11月30日13:17 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Cyber Monday online spend set to hit over $15 billion, Adobe Analytics forecasts",
+          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "anthropic-security",
+      "section": "brief",
+      "category": "科技",
+      "title": "路透称 Anthropic 拟发布安全公告，内容尚待确认",
+      "summary": "路透引述知情人士称，Anthropic 计划就安全和后量子加密发布消息。后量子加密是用于应对未来量子计算风险的密码技术，公开信息仍不足以确认具体进展。",
+      "fullBody": "路透引述知情人士称，Anthropic 计划就安全和后量子加密发布消息。后量子加密是用于应对未来量子计算风险的密码技术，公开信息仍不足以确认具体进展。\n\n报道时间与核验　路透11月30日15:01 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Anthropic plans announcement around security, post-quantum encryption, sources say",
+          "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "sarkozy-appeal",
+      "section": "brief",
+      "category": "司法",
+      "title": "法国上诉法院认定萨科齐刑事共谋罪成立",
+      "summary": "巴黎上诉法院11月30日在涉及竞选资金的案件中认定法国前总统萨科齐刑事共谋罪成立。裁决范围以法院判决为准。",
+      "fullBody": "巴黎上诉法院11月30日在涉及竞选资金的案件中认定法国前总统萨科齐刑事共谋罪成立。裁决范围以法院判决为准。\n\n报道时间与核验　路透11月30日13:10 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Paris court of appeal finds Sarkozy guilty of criminal conspiracy",
+          "url": "https://www.reuters.com/world/europe/paris-court-appeal-finds-sarkozy-guilty-criminal-conspiracy-2026-11-30/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "id": "yemen-gas",
+      "section": "brief",
+      "category": "国际政治",
+      "title": "沙特主导联军称也门一处天然气设施遇袭",
+      "summary": "沙特主导联军11月30日称，胡塞武装袭击了也门一处天然气设施。联军说无人受伤，设施运作未受影响，相关说法待独立核实。",
+      "fullBody": "沙特主导联军11月30日称，胡塞武装袭击了也门一处天然气设施。联军说无人受伤，设施运作未受影响，相关说法待独立核实。\n\n报道时间与核验　路透11月30日21:26 UTC刊发。",
+      "why": "",
+      "source": "Reuters",
+      "tag": "",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "label": "Reuters · Saudi-led coalition says Yemen’s Houthis attacked gas facility",
+          "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-attacked-gas-facility-2026-11-30/"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 投资继续扩大，研发与合规开始出现更明确的检查点",
+      "body": "Crux AI 据报争取扩大贷款，Core Scientific 已获过桥融资。两笔消息表明芯片和数据中心支出需要大量先期资金。与此同时，Anthropic 给模型迭代设置等待期，英伟达公布合规汇报架构。资金到位后能否按计划推进，要看各自的安全检查、出口约束和后续融资条件。",
+      "watch": "关注贷款实际签约、Anthropic 安全评估是否延长以及英伟达后续监督披露。"
+    },
+    {
+      "title": "增长与需求数据分化，央行判断须回到本地条件",
+      "body": "印度的7.9%衡量季度实际产出相对上年同期的增长，中国49.4反映制造企业相对上月的景气判断，澳大利亚1.7%的降幅反映住宅价格环比变化。三组数据共同显示需求强弱因国家与市场而异。利率对当地消费、投资和住房的作用，需要各自的数据验证。",
+      "watch": "关注印度通胀与央行声明、中国制造业新订单、澳大利亚住宅成交和信贷。"
+    },
+    {
+      "title": "政治承诺需要通过谈判和执行条款检验",
+      "body": "西班牙组阁条件、乌克兰安全保障讨论和加沙先遣部署线索来自不同情境，都还需要转化为实施安排。组阁主张取决于议会支持，安全保障取决于各方承担哪些义务，先遣部署还需参与国和具体日期。",
+      "watch": "关注联合执政协议、可公开的安全承诺和加沙参与国的正式公告。"
+    }
+  ],
+  "coverageChecklist": [
+    [
+      "路透与彭博",
+      "检查两家官网可访问首页、板块与公开索引。彭博公开首页进入亚洲版，其 Latest 全量排序与部分付费原文未能核验。逐条注明官网、摘要或署名转载范围。"
+    ],
+    [
+      "领域与重大事件",
+      "复查政治、外交与安全、央行、市场与商品、IPO、融资、并购、财报与监管、科技、能源、气候、灾害及医疗。纳入大型收购、AI 融资与肺癌临床试验。无窗口内足够证据的独立 IPO 定价或新增财报未纳入。"
+    ],
+    [
+      "跨期去重",
+      "对照11月30日归档的31篇。西班牙保留组阁条件及桑切斯新表态，加沙保留先遣部署时间线索，英伟达保留汇报架构及宣誓问询。排除这些事件的旧计票、旧授权与此前已披露的监督框架。"
+    ],
+    [
+      "核验口径",
+      "原文明确的刊发时点以 UTC 列示。其余核到日期为止。消息人士、预测、市场盘中报价与试验阶段性数据均按实际证据标注。"
+    ]
+  ],
+  "disclaimer": "信息来自 Reuters、Bloomberg 及所列官方或公开来源。付费正文未能读取时，核查限于公开摘要、索引或可查转载。",
+  "editorNote": "期刊日期按北京时间计。标题下保留完整正文，头条结尾各用一句新闻分析。"
+}
