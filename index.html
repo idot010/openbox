@@ -133,6 +133,8 @@
 .edition-explainer{display:inline-flex;align-items:center;gap:.5em;padding:7px 12px;border:1px solid var(--green);color:var(--green);font-size:13px;font-weight:650;text-decoration:none}
 .edition-explainer:hover,.edition-explainer:focus-visible{background:#edf4ee}
 .edition-explainer[hidden]{display:none}
+.briefing-document{display:block;width:100%;border:0;background:white}
+.briefing-document[hidden],#hero-dek[hidden],#stats[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -151,6 +153,7 @@
 <div class="archive-mobile" style="display:none"><label for="mobile-archive">历史简报</label><select class="archive-select" id="mobile-archive"><option value="2026-11-18">2026 / 11 / 18</option></select></div>
 <div class="stat-grid" id="stats"><div class="stat"><strong>$81.31B</strong><span>Anthropic 公开 IPO 募资</span></div><div class="stat"><strong>€45B</strong><span>欧盟拟议乌克兰贷款</span></div><div class="stat"><strong>3</strong><span>中美俄三方会谈</span></div></div>
 <div class="toolbar"><div class="filterbar" id="filters" aria-label="按内容类型筛选"><button class="selected" data-filter="all">全部</button><button data-filter="top">头条</button><button data-filter="reuters">路透社</button><button data-filter="bloomberg">彭博社</button><button data-filter="brief">快讯</button><button data-filter="trends">趋势</button></div><label class="search-wrap" aria-label="搜索新闻"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"/></svg><input id="search" placeholder="搜索关键词 / 事件" autocomplete="off"/><kbd>⌘ K</kbd></label></div>
+<iframe class="briefing-document" id="briefing-document" title="本期简报正文" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
 <section class="section" id="top-stories" data-section="top"><div class="section-title"><div class="section-title-left"><span class="section-no">01.</span><h2>今日最重要的全球新闻</h2></div><span class="section-caption">TOP STORIES / 重点详述</span></div><div class="story-grid" id="list-top"></div></section>
 <section class="section" id="reuters" data-section="reuters"><div class="section-title"><div class="section-title-left"><span class="section-no">02.</span><h2>路透社重点补充</h2></div><span class="section-caption">REUTERS / 更多重要报道</span></div><div class="list-grid" id="list-reuters"></div></section>
 <section class="section" id="bloomberg" data-section="bloomberg"><div class="section-title"><div class="section-title-left"><span class="section-no">03.</span><h2>彭博社重点补充</h2></div><span class="section-caption">BLOOMBERG / 金融与产业</span></div><div class="list-grid" id="list-bloomberg"></div></section>
@@ -185,6 +188,7 @@ function articleCard(s,i,feat=false){
 function briefCard(s){return `<article class="brief-item" data-id="${esc(s.id)}" data-search="${esc([s.title,s.summary,s.fullBody,s.category,s.source].join(' ')).toLowerCase()}"><div class="story-category">${esc(s.category)}</div><h3>${esc(s.title)}</h3>${bodyHTML(s.fullBody||s.summary)}${sourceLinks(s)}</article>`}
 function render(data){DATA=data;document.title=`经纬 · ${data.dateLabel}全球新闻简报`;const issue=data.issue||'VOL. —';$('header-date').textContent=data.date.replaceAll('-','.');$('hero-title').textContent=data.headline;$('hero-dek').textContent=data.dek;$('hero-date').textContent=data.dateLabel;$('hero-coverage').textContent=data.coverage;$('hero-serial').textContent=issue;$('footer-date').textContent=`${data.date.replaceAll('-','.')} · ${issue}`;$('disclaimer').textContent=data.disclaimer||'';
 void updateExplainer(data);
+void updateBriefingDocument(data);
 $('stats').innerHTML=(data.spotlight||[]).map(v=>`<div class="stat"><strong>${esc(v[0])}</strong><span>${esc(v[1])}</span></div>`).join('');
 for(const sec of ['top','reuters','bloomberg','brief']){const ss=data.stories.filter(s=>s.section===sec);$("list-"+sec).innerHTML=ss.map((s,i)=>sec==='brief'?briefCard(s):articleCard(s,i,sec==='top'&&i===0)).join('')}
 $('trend-grid').innerHTML=(data.trends||[]).map((t,i)=>`<article class="trend" data-search="${esc([t.title,t.body,t.fullBody,t.watch].join(' ')).toLowerCase()}"><span class="trend-number">0${i+1} / THE BIG PICTURE</span><h3>${esc(t.title)}</h3>${bodyHTML(t.fullBody||t.body)}<div class="watch"><strong>接下来观察：</strong>${esc(t.watch)}</div></article>`).join('');
@@ -192,7 +196,78 @@ const methods=$('disclaimer').parentElement;
 methods.querySelectorAll('.dynamic-coverage').forEach(el=>el.remove());
 if(Array.isArray(data.coverageChecklist))methods.insertAdjacentHTML('beforeend',`<div class="dynamic-coverage"><h3 style="margin-top:20px">本期覆盖自检</h3><div class="coverage-grid">${data.coverageChecklist.map(([n,v])=>`<div class="name">${esc(n)}</div><div>${esc(v)}</div>`).join('')}</div><p class="full-edition-note">${esc(data.editorNote||'')}</p></div>`);
 applyFilter();}
+const briefingFrame=$('briefing-document');
+let briefingEdition;
+let briefingResize;
+async function updateBriefingDocument(edition){
+  briefingEdition=undefined;
+  briefingResize?.disconnect();
+  briefingFrame.hidden=true;
+  briefingFrame.removeAttribute('src');
+  $('hero-dek').hidden=false;
+  $('stats').hidden=false;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(edition.date))return;
+  const path=`./briefing-${edition.date}.html`;
+  try{
+    const response=await fetch(path,{method:'HEAD'});
+    if(DATA===edition&&response.ok)briefingFrame.src=path;
+  }catch{ /* The existing edition is still readable. */ }
+}
+briefingFrame.addEventListener('load',()=>{
+  const doc=briefingFrame.contentDocument;
+  const expected=new URL(`./briefing-${DATA.date}.html`,location.href).href;
+  if(!doc?.querySelector('main')||doc.URL!==expected)return;
+  briefingEdition=DATA;
+  for(const link of doc.querySelectorAll('a[href]')){
+    if(!['http:','https:'].includes(new URL(link.href).protocol))continue;
+    link.target='_blank';
+    link.rel='noopener noreferrer';
+  }
+  $('hero-dek').hidden=true;
+  $('stats').hidden=true;
+  briefingFrame.hidden=false;
+  applyFilter();
+  briefingResize=new ResizeObserver(()=>sizeBriefing(doc));
+  briefingResize.observe(doc.body);
+});
+function sizeBriefing(doc){briefingFrame.style.height=`${Math.ceil(doc.body.getBoundingClientRect().height)}px`;}
+function filterBriefingDocument(){
+  const doc=briefingFrame.contentDocument;
+  const sections=[...doc.querySelectorAll('main > section')];
+  let total=0;
+  for(const section of sections){
+    const kind={core:'top',important:'brief',quick:'brief',trends:'trends'}[section.id];
+    const showAll=filter==='all';
+    const media=filter==='reuters'||filter==='bloomberg';
+    const entries=[...section.querySelectorAll(':scope > article')];
+    if(!entries.length)entries.push(...section.querySelectorAll(':scope > p'));
+    let visible=0;
+    for(const entry of entries){
+      const matchesFilter=showAll||kind===filter||(media&&entry.querySelector('.source')?.textContent.toLowerCase().includes(filter));
+      const match=matchesFilter&&(!q||entry.textContent.toLowerCase().includes(q));
+      entry.hidden=!match;
+      if(match)visible++;
+    }
+    section.hidden=visible===0&&!(showAll&&!q);
+    total+=visible;
+  }
+  for(const element of doc.querySelectorAll('main > footer'))element.hidden=filter!=='all'||!!q;
+  let empty=doc.getElementById('briefing-empty');
+  if(!empty){
+    empty=doc.createElement('p');
+    empty.id='briefing-empty';
+    empty.textContent='本期没有符合条件的内容。';
+    doc.querySelector('main').append(empty);
+  }
+  empty.hidden=total>0||(filter==='all'&&!q);
+  sizeBriefing(doc);
+}
 function applyFilter(){
+  if(briefingEdition===DATA){
+    document.querySelectorAll('[data-section],#methodology').forEach(section=>section.classList.add('hidden'));
+    filterBriefingDocument();
+    return;
+  }
   document.querySelectorAll('[data-section]').forEach(section=>{
     const show=filter==='all'||section.dataset.section===filter;
     section.classList.toggle('hidden',!show);
