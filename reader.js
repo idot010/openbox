@@ -3,6 +3,7 @@
 const $=id=>document.getElementById(id);
 const mobile=matchMedia('(max-width:750px)');
 const datePattern=/^\d{4}-\d{2}-\d{2}$/;
+const chapterFilterStart='2026-12-01';
 const entries=new Map();
 const documents=new Map();
 let dates=[],date='',mode='brief',expanded=true,filter='all',query='',observer=null;
@@ -71,9 +72,12 @@ function setSection(section,kind){
     head.append(title);
   }
 }
-function controls(){
+function controls(edition,nav){
+  const categories=edition>=chapterFilterStart
+    ? [['all','全部'],...nav]
+    : [['all','全部'],['top','头条'],['reuters','路透社'],['bloomberg','彭博社'],['brief','快讯'],['trends','趋势']];
   return `<div class="toolbar"><div class="filterbar" aria-label="按内容筛选">
-    ${[['all','全部'],['top','头条'],['reuters','路透社'],['bloomberg','彭博社'],['brief','快讯'],['trends','趋势']].map(([value,title])=>`<button type="button" data-filter="${value}">${title}</button>`).join('')}
+    ${categories.map(([value,title])=>`<button type="button" data-filter="${escape(value)}">${escape(title)}</button>`).join('')}
     </div><label class="search-wrap" for="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="搜索关键词 / 事件" type="search" autocomplete="off" aria-label="搜索新闻"></label></div>
     <p id="search-empty" class="read-state" hidden>本期没有符合条件的内容。</p>`;
 }
@@ -125,8 +129,6 @@ function importContent(html,kind,edition){
     }else setSection(section);
   }
   if(kind==='brief'){
-    const hero=main.querySelector(':scope > .hero');
-    hero?.insertAdjacentHTML('afterend',controls());
     const footer=main.querySelector(':scope > footer');
     if(footer){footer.className='source-note';footer.id='b-methodology';}
   }
@@ -140,6 +142,9 @@ function importContent(html,kind,edition){
   wrapper.append(...main.childNodes);
   const nav=[...wrapper.querySelectorAll('section[id]')].filter(el=>titleText(el)).map(el=>[el.id,titleText(el)]);
   if(wrapper.querySelector('#b-methodology'))nav.push(['b-methodology','本期采编说明']);
+  if(kind==='brief'){
+    wrapper.querySelector(':scope > .hero')?.insertAdjacentHTML('afterend',controls(edition,nav));
+  }
   return {node:wrapper,nav};
 }
 function paragraphs(source){
@@ -179,7 +184,7 @@ function legacyDocument(data){
   wrapper.innerHTML=`<div class="hero"><div class="kicker">THE BIG PICTURE · TODAY IN FOCUS</div><h1>${escape(data.headline)}</h1>
   <p class="dek">${escape(data.dek)}</p><div class="hero-meta"><span class="outline-pill">${escape(data.dateLabel)}</span><span class="outline-pill">${escape(data.coverage)}</span><span class="hero-serial">${escape(data.issue)}</span></div></div>
   ${data.spotlight?.length?`<div class="stat-grid">${data.spotlight.map(([n,l])=>`<div class="stat"><strong>${escape(n)}</strong><span>${escape(l)}</span></div>`).join('')}</div>`:''}
-  ${controls()}${parts.join('')}
+  ${controls(data.date,nav)}${parts.join('')}
   <footer id="b-methodology" class="source-note"><h2>编辑与核查</h2>
     ${(data.coverageChecklist||[]).map(([n,v])=>`<p><strong>${escape(n)}</strong>　${escape(v)}</p>`).join('')}
     ${paragraphs(data.disclaimer)}${paragraphs(data.editorNote)}</footer>`;
@@ -275,19 +280,26 @@ function applyFilter(){
     button.classList.toggle('selected',selected);
     button.setAttribute('aria-pressed',String(selected));
   });
+  const byChapter=date>=chapterFilterStart;
   const media=filter==='reuters'||filter==='bloomberg';
   for(const section of $('main').querySelectorAll('.brief-section')){
+    const chapterSelected=filter==='all'||section.id===filter;
     let visible=0;
     for(const item of section.querySelectorAll('[data-entry]')){
-      const allowed=filter==='all'||section.dataset.section===filter||(media&&containsMedia(item,filter));
+      const allowed=byChapter?chapterSelected:
+        filter==='all'||section.dataset.section===filter||(media&&containsMedia(item,filter));
       item.hidden=!(allowed&&(!query||item.textContent.toLowerCase().includes(query)));
       if(!item.hidden)visible++;
     }
-    section.hidden=!visible;
-    hits+=visible;
+    section.hidden=byChapter&&!query?!chapterSelected:!visible;
+    hits+=byChapter&&!section.hidden?Math.max(1,visible):visible;
   }
   const footer=$('b-methodology');
-  if(footer)footer.hidden=filter!=='all'||!!query;
+  if(footer){
+    const footerSelected=filter==='all'||(byChapter&&filter===footer.id);
+    footer.hidden=!footerSelected||!!query;
+    if(byChapter&&!footer.hidden)hits++;
+  }
   $('search-empty').hidden=hits>0;
 }
 function initUtilization(){
