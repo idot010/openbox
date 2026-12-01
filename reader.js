@@ -303,6 +303,17 @@ function initUtilization(){
   slider.addEventListener('input',update);
   update();
 }
+function initSeatChart(){
+  const seats=$('seatdots');
+  if(!seats||seats.childElementCount)return;
+  for(let index=0;index<120;index++){
+    const tile=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    const attributes={x:12+(index%20)*16,y:8+Math.floor(index/20)*15,width:12,height:11,rx:2,
+      fill:index<40?'#537fa7':index<65?'#c79851':index<90?'#599783':'#9ca2ad'};
+    for(const [name,value] of Object.entries(attributes))tile.setAttribute(name,String(value));
+    seats.append(tile);
+  }
+}
 function showState(message,retry){
   const state=document.createElement('p');
   state.className='read-state';
@@ -334,7 +345,7 @@ async function render(anchor){
         $('main').querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;applyFilter();});
         $('search').oninput=event=>{query=event.target.value.trim().toLowerCase();applyFilter();};
         applyFilter();
-      }else {initBond();initUtilization();}
+      }else {initBond();initUtilization();initSeatChart();}
       watchSections();
     }
     painted=!!content;
