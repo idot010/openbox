@@ -387,6 +387,16 @@ document.querySelectorAll('[data-toggle]').forEach(b=>b.onclick=()=>{
 });
 document.addEventListener('click',event=>{
   if(!event.target.closest('.archive-area'))toggleCalendar(false);
+  const anchor=event.target.closest('#main a[href^="#"]');
+  if(anchor){
+    const id=anchor.getAttribute('href').slice(1);
+    if(id==='top'||$(id)){
+      event.preventDefault();
+      if(id==='top'){setMobileMenu('');scrollInstant(0);}
+      else jumpToSection(id);
+      return;
+    }
+  }
   const link=event.target.closest('[data-view],[data-top]');
   if(!link)return;
   event.preventDefault();
