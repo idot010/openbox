@@ -85,6 +85,10 @@ function importContent(html,kind,edition){
   const parsed=new DOMParser().parseFromString(html,'text/html');
   const main=parsed.querySelector('main');
   if(!main||!main.querySelector('h1'))throw new Error('缺少正文');
+  const article=main.firstElementChild;
+  if(main.children.length===1&&article?.matches('article')&&article.querySelector(':scope > h1')){
+    article.replaceWith(...article.childNodes);
+  }
   const tagged=main.dataset.date;
   if(tagged&&tagged!==edition)throw new Error('正文日期不一致');
   main.querySelectorAll('script,iframe,object,embed,style,link,form,foreignObject').forEach(el=>el.remove());
@@ -107,10 +111,17 @@ function importContent(html,kind,edition){
   // The shell provides the same chapter links in its desktop and mobile navigation.
   main.querySelector(':scope > nav')?.remove();
   let enclosing;
+  const assignedIds=new Set([...main.querySelectorAll('[id]')].map(el=>el.id));
+  let chapterNumber=0;
   for(const child of [...main.children]){
     if(child.matches('h2')){
       enclosing=document.createElement('section');
-      enclosing.id=child.id;
+      let id=child.id;
+      if(!id){
+        do { id='chapter-'+(++chapterNumber); } while(assignedIds.has(id));
+        assignedIds.add(id);
+      }
+      enclosing.id=id;
       child.removeAttribute('id');
       child.replaceWith(enclosing);
       enclosing.append(child);
@@ -121,7 +132,16 @@ function importContent(html,kind,edition){
   for(const section of main.querySelectorAll(':scope > section')){
     if(kind==='brief'){
       const key=labels[section.id]||'brief';
-      for(const item of section.querySelectorAll(':scope > article, :scope > p')){
+      let story;
+      for(const child of [...section.children]){
+        if(child.matches('h3')){
+          story=document.createElement('article');
+          child.replaceWith(story);
+          story.append(child);
+        }else if(child.matches('article,h2'))story=undefined;
+        else if(story)story.append(child);
+      }
+      for(const item of section.querySelectorAll(':scope > article, :scope > p, :scope > ul, :scope > ol, :scope > figure, :scope > table, :scope > div')){
         item.dataset.entry='';
         if(item.matches('article'))item.classList.add('article');
       }
