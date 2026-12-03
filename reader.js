@@ -113,15 +113,16 @@ function importContent(html,kind,edition){
   let enclosing;
   const assignedIds=new Set([...main.querySelectorAll('[id]')].map(el=>el.id));
   let chapterNumber=0;
+  const nextChapterId=()=>{
+    let id;
+    do { id='chapter-'+(++chapterNumber); } while(assignedIds.has(id));
+    assignedIds.add(id);
+    return id;
+  };
   for(const child of [...main.children]){
     if(child.matches('h2')){
       enclosing=document.createElement('section');
-      let id=child.id;
-      if(!id){
-        do { id='chapter-'+(++chapterNumber); } while(assignedIds.has(id));
-        assignedIds.add(id);
-      }
-      enclosing.id=id;
+      enclosing.id=child.id||nextChapterId();
       child.removeAttribute('id');
       child.replaceWith(enclosing);
       enclosing.append(child);
@@ -130,6 +131,7 @@ function importContent(html,kind,edition){
   }
   const labels={core:'top',important:'brief',quick:'brief',overview:'overview',trends:'trends'};
   for(const section of main.querySelectorAll(':scope > section')){
+    if(!section.id&&titleText(section))section.id=nextChapterId();
     if(kind==='brief'){
       const key=labels[section.id]||'brief';
       let story;
@@ -335,6 +337,18 @@ function initUtilization(){
   slider.addEventListener('input',update);
   update();
 }
+function initFundingChart(){
+  const slider=$('funding'),value=$('fundingValue'),total=$('postMoney'),dilution=$('dilution');
+  if(!slider||!value||!total||!dilution)return;
+  const update=()=>{
+    const raised=Number(slider.value);
+    value.textContent=raised;
+    total.textContent=2320+raised;
+    dilution.textContent=(100*raised/(2320+raised)).toFixed(2)+'%';
+  };
+  slider.addEventListener('input',update);
+  update();
+}
 function initSeatChart(){
   const seats=$('seatdots');
   if(!seats||seats.childElementCount)return;
@@ -377,7 +391,7 @@ async function render(anchor){
         $('main').querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;applyFilter();});
         $('search').oninput=event=>{query=event.target.value.trim().toLowerCase();applyFilter();};
         applyFilter();
-      }else {initBond();initUtilization();initSeatChart();}
+      }else {initBond();initUtilization();initFundingChart();initSeatChart();}
       watchSections();
     }
     painted=!!content;
