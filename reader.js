@@ -86,7 +86,7 @@ function importContent(html,kind,edition){
   const main=parsed.querySelector('main');
   if(!main||!main.querySelector('h1'))throw new Error('缺少正文');
   const article=main.firstElementChild;
-  if(main.children.length===1&&article?.matches('article')&&article.querySelector(':scope > h1')){
+  if(main.children.length===1&&article?.matches('article')&&article.querySelector(':scope > h1, :scope > header > h1')){
     article.replaceWith(...article.childNodes);
   }
   const tagged=main.dataset.date;
@@ -96,6 +96,13 @@ function importContent(html,kind,edition){
     for(const attr of [...el.attributes]){
       if(/^on/i.test(attr.name)||attr.name==='srcdoc'||(attr.name==='style'&&/url\s*\(|@import/i.test(attr.value)))el.removeAttribute(attr.name);
       if(['href','src','xlink:href'].includes(attr.name)&&!attr.value.startsWith('#')&&!safeHref(attr.value))el.removeAttribute(attr.name);
+    }
+  }
+  if(kind==='explain'){
+    for(const link of main.querySelectorAll('a[href]')){
+      if(link.getAttribute('href')===edition+'-briefing.html'){
+        link.setAttribute('href','#date='+edition+'&view=brief');
+      }
     }
   }
   const wrapper=document.createElement('div');
@@ -349,6 +356,18 @@ function initFundingChart(){
   slider.addEventListener('input',update);
   update();
 }
+function initMortgageChart(){
+  const slider=$('rate'),rateLabel=$('rv'),payment=$('pay');
+  if(!slider||!rateLabel||!payment)return;
+  const update=()=>{
+    const rate=Number(slider.value);
+    const monthlyRate=rate/1200;
+    rateLabel.textContent=rate+'%';
+    payment.textContent='$'+Math.round(300000*monthlyRate/(1-Math.pow(1+monthlyRate,-360))).toLocaleString('en-US');
+  };
+  slider.addEventListener('input',update);
+  update();
+}
 function initSeatChart(){
   const seats=$('seatdots');
   if(!seats||seats.childElementCount)return;
@@ -391,7 +410,7 @@ async function render(anchor){
         $('main').querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;applyFilter();});
         $('search').oninput=event=>{query=event.target.value.trim().toLowerCase();applyFilter();};
         applyFilter();
-      }else {initBond();initUtilization();initFundingChart();initSeatChart();}
+      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initSeatChart();}
       watchSections();
     }
     painted=!!content;
