@@ -84,6 +84,10 @@ function controls(edition,nav){
 function importContent(html,kind,edition){
   const parsed=new DOMParser().parseFromString(html,'text/html');
   const main=parsed.querySelector('main');
+  const precedingHeader=main?.previousElementSibling;
+  if(main&&!main.querySelector('h1')&&precedingHeader?.matches('header')&&precedingHeader.querySelector('h1')){
+    main.prepend(precedingHeader);
+  }
   if(!main||!main.querySelector('h1'))throw new Error('缺少正文');
   const article=main.firstElementChild;
   if(main.children.length===1&&article?.matches('article')&&article.querySelector(':scope > h1, :scope > header > h1')){
@@ -368,6 +372,18 @@ function initMortgageChart(){
   slider.addEventListener('input',update);
   update();
 }
+function initDebtCoverageChart(){
+  const slider=$('rev'),revenue=$('rv'),cashFlow=$('cf'),coverage=$('ds');
+  if(!slider||!revenue||!cashFlow||!coverage)return;
+  const update=()=>{
+    const amount=Number(slider.value);
+    revenue.textContent=amount;
+    cashFlow.textContent=amount-40;
+    coverage.textContent=((amount-40)/40).toFixed(2);
+  };
+  slider.addEventListener('input',update);
+  update();
+}
 function initSeatChart(){
   const seats=$('seatdots');
   if(!seats||seats.childElementCount)return;
@@ -410,7 +426,7 @@ async function render(anchor){
         $('main').querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;applyFilter();});
         $('search').oninput=event=>{query=event.target.value.trim().toLowerCase();applyFilter();};
         applyFilter();
-      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initSeatChart();}
+      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initDebtCoverageChart();initSeatChart();}
       watchSections();
     }
     painted=!!content;
