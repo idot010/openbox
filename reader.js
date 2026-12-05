@@ -384,6 +384,16 @@ function initDebtCoverageChart(){
   slider.addEventListener('input',update);
   update();
 }
+function initBudgetChart(){
+  const slider=$('interest'),interest=$('iv'),deficit=$('def');
+  if(!slider||!interest||!deficit)return;
+  const update=()=>{
+    interest.textContent=slider.value;
+    deficit.textContent=5+Number(slider.value);
+  };
+  slider.addEventListener('input',update);
+  update();
+}
 function initSeatChart(){
   const seats=$('seatdots');
   if(!seats||seats.childElementCount)return;
@@ -426,7 +436,7 @@ async function render(anchor){
         $('main').querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;applyFilter();});
         $('search').oninput=event=>{query=event.target.value.trim().toLowerCase();applyFilter();};
         applyFilter();
-      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initDebtCoverageChart();initSeatChart();}
+      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initDebtCoverageChart();initBudgetChart();initSeatChart();}
       watchSections();
     }
     painted=!!content;
