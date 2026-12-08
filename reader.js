@@ -83,7 +83,7 @@ function controls(edition,nav){
 }
 function importContent(html,kind,edition){
   const parsed=new DOMParser().parseFromString(html,'text/html');
-  const main=parsed.querySelector('main');
+  const main=parsed.querySelector('main')||(parsed.body.querySelector(':scope > header > h1')?parsed.body:null);
   const precedingHeader=main?.previousElementSibling;
   if(main&&!main.querySelector('h1')&&precedingHeader?.matches('header')&&precedingHeader.querySelector('h1')){
     main.prepend(precedingHeader);
@@ -394,6 +394,14 @@ function initBudgetChart(){
   slider.addEventListener('input',update);
   update();
 }
+function initTeachingSlider(id,format){
+  const output=$(id);
+  const slider=output?.closest('figure')?.querySelector('input[type="range"]');
+  if(!slider)return;
+  const update=()=>{output.textContent=format(Number(slider.value));};
+  slider.addEventListener('input',update);
+  update();
+}
 function initSeatChart(){
   const seats=$('seatdots');
   if(!seats||seats.childElementCount)return;
@@ -436,7 +444,10 @@ async function render(anchor){
         $('main').querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;applyFilter();});
         $('search').oninput=event=>{query=event.target.value.trim().toLowerCase();applyFilter();};
         applyFilter();
-      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initDebtCoverageChart();initBudgetChart();initSeatChart();}
+      }else {initBond();initUtilization();initFundingChart();initMortgageChart();initDebtCoverageChart();initBudgetChart();
+        initTeachingSlider('u',value=>((40-value)/(1000-value)*100).toFixed(2)+'%');
+        initTeachingSlider('pv',value=>value+'%：'+(100/Math.pow(1+value/100,5)).toFixed(2)+'元');
+        initSeatChart();}
       watchSections();
     }
     painted=!!content;
