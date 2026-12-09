@@ -402,6 +402,17 @@ function initTeachingSlider(id,format){
   slider.addEventListener('input',update);
   update();
 }
+function initEquipmentChart(){
+  const slider=$('equipment'),equipment=$('eqv'),investment=$('inv'),imports=$('imp');
+  if(!slider||!equipment||!investment||!imports)return;
+  const update=()=>{
+    equipment.textContent=slider.value;
+    investment.textContent=Number(slider.value)+10;
+    imports.textContent=slider.value;
+  };
+  slider.addEventListener('input',update);
+  update();
+}
 function initSeatChart(){
   const seats=$('seatdots');
   if(!seats||seats.childElementCount)return;
@@ -447,6 +458,7 @@ async function render(anchor){
       }else {initBond();initUtilization();initFundingChart();initMortgageChart();initDebtCoverageChart();initBudgetChart();
         initTeachingSlider('u',value=>((40-value)/(1000-value)*100).toFixed(2)+'%');
         initTeachingSlider('pv',value=>value+'%：'+(100/Math.pow(1+value/100,5)).toFixed(2)+'元');
+        initEquipmentChart();
         initSeatChart();}
       watchSections();
     }
