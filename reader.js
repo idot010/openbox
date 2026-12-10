@@ -459,6 +459,7 @@ async function render(anchor){
         initTeachingSlider('u',value=>((40-value)/(1000-value)*100).toFixed(2)+'%');
         initTeachingSlider('pv',value=>value+'%：'+(100/Math.pow(1+value/100,5)).toFixed(2)+'元');
         initEquipmentChart();
+        initTeachingSlider('out',value=>value+'%；每年利息 '+Math.round(1000000*value/100).toLocaleString()+' 元');
         initSeatChart();}
       watchSections();
     }
