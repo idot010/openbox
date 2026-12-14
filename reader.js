@@ -83,7 +83,7 @@ function controls(edition,nav){
 }
 function importContent(html,kind,edition){
   const parsed=new DOMParser().parseFromString(html,'text/html');
-  const main=parsed.querySelector('main')||(parsed.body.querySelector(':scope > header > h1')?parsed.body:null);
+  const main=parsed.querySelector('main')||(parsed.body.querySelector(':scope > header > h1, :scope > h1')?parsed.body:null);
   const precedingHeader=main?.previousElementSibling;
   if(main&&!main.querySelector('h1')&&precedingHeader?.matches('header')&&precedingHeader.querySelector('h1')){
     main.prepend(precedingHeader);
